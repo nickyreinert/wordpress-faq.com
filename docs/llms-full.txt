@@ -22841,6 +22841,21 @@ Source WordPress 7.2 Release Candidate 3 — WordPress.org News
 ---
 
 ---
+title: WordPress 7.2 Release Candidate 4
+url: https://wordpress-faq.com/news/wordpress-7-2-release-candidate-4/
+date: 2026-12-01
+lastmod: 2026-12-01
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, core, news, release
+WordPress 7.2 Release Candidate 4 This version of the WordPress software is still under development. Please do not install, run, or test this version of WordPress on production or mission-critical websites. Instead, it’s recommended to evaluate RC4 on a test server and site. WordPress testing methods Plugin Install and activate the WordPress Beta Tester plugin on a WordPress install. (Select…
+Announced on the official WordPress.org news blog on 2026-12-01.
+Source WordPress 7.2 Release Candidate 4 — WordPress.org News
+---
+
+---
 title: WordPress Advantages and Disadvantages Explained
 url: https://wordpress-faq.com/comparison/wordpress-pros-cons/
 date: 2026-07-05

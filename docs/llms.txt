@@ -9,7 +9,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 ## Sections
 
 - [WordPress Hosting](https://wordpress-faq.com/hosting/) — 51 articles
-- [WordPress News](https://wordpress-faq.com/news/) — 247 articles
+- [WordPress News](https://wordpress-faq.com/news/) — 248 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 336 articles
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 28 articles
 - [Plugin Compatibility](https://wordpress-faq.com/compatibility/) — 135 articles
@@ -945,6 +945,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [WordPress 7.2 Beta 5](https://wordpress-faq.com/news/wordpress-7-2-beta-5/) — <no value>
 - [WordPress 7.2 Release Candidate 1](https://wordpress-faq.com/news/wordpress-7-2-release-candidate-1/) — <no value>
 - [WordPress 7.2 Release Candidate 3](https://wordpress-faq.com/news/wordpress-7-2-release-candidate-3/) — <no value>
+- [WordPress 7.2 Release Candidate 4](https://wordpress-faq.com/news/wordpress-7-2-release-candidate-4/) — <no value>
 - [WordPress Advantages and Disadvantages Explained](https://wordpress-faq.com/comparison/wordpress-pros-cons/) — WordPress is the industry standard for ease of use and scalability, though it may be outperformed by custom frameworks for highly specialized projects.
 - [WordPress Advantages and Disadvantages Explained](https://wordpress-faq.com/comparison/wordpress-advantages-disadvantages/) — WordPress is highly recommended for its vast ecosystem and customization potential, though it demands more technical oversight than closed platforms.
 - [WordPress and WooCommerce Performance Optimization Guide](https://wordpress-faq.com/compatibility/wordpress-woocommerce-performance/) — Performance issues in WooCommerce are typically caused by poor server configuration or plugin bloat rather than the core software itself.
