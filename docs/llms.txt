@@ -8,13 +8,13 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 
 ## Sections
 
+- [WordPress Hosting](https://wordpress-faq.com/hosting/) — 51 articles
 - [WordPress News](https://wordpress-faq.com/news/) — 246 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 336 articles
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 28 articles
 - [Plugin Compatibility](https://wordpress-faq.com/compatibility/) — 135 articles
 - [WordPress Comparisons](https://wordpress-faq.com/comparison/) — 76 articles
 - [WordPress Plugin & Tool Reviews](https://wordpress-faq.com/review/) — 64 articles
-- [WordPress Hosting](https://wordpress-faq.com/hosting/) — 50 articles
 - [WordPress Errors & Fixes](https://wordpress-faq.com/error/) — 67 articles
 - [WordPress Themes](https://wordpress-faq.com/theme/) — 11 articles
 - [WordPress & PHP Versions](https://wordpress-faq.com/version/) — 7 articles
@@ -367,6 +367,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [Gutenberg vs Page Builders: Performance and Workflow](https://wordpress-faq.com/comparison/gutenberg-page-builder/) — Community consensus favors Gutenberg with block libraries for performance, while page builders are recommended only for specific design requirements.
 - [Hello Elementor Theme Review](https://wordpress-faq.com/review/hello-elementor-review/) — Hello Elementor is a lightweight, minimalist starter theme that serves as an ideal foundation for users building sites with the Elementor page builder.
 - [Hostinger vs Hetzner WordPress Hosting Comparison](https://wordpress-faq.com/comparison/hetzner-hostinger/) — Hostinger is better for beginners needing managed WordPress features, while Hetzner is superior for experienced users requiring raw power and value.
+- [Hostinger WordPress Slow Loading Issues and Optimization](https://wordpress-faq.com/hosting/hostinger-wordpress-performance/) — Performance issues on Hostinger are typically caused by unoptimized images or plugin conflicts rather than the hosting environment itself.
 - [How Many WordPress Plugins Are Too Many?](https://wordpress-faq.com/core/wordpress-plugin-count-optimization/) — Performance issues are typically caused by poorly coded plugins or server resource limits rather than the sheer quantity of active plugins.
 - [How Many WordPress Plugins Are Too Many?](https://wordpress-faq.com/compatibility/wordpress-plugin-count-optimization/) — There is no fixed limit, as performance depends on plugin quality, code efficiency, and server resources rather than the raw count of installations.
 - [How Many WordPress Plugins Is Too Many?](https://wordpress-faq.com/core/wordpress-plugin-count-performance/) — There is no fixed limit, but excessive plugins often cause performance bloat, so prioritize lightweight, task-specific solutions over multipurpose ones.
