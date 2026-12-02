@@ -8,8 +8,8 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 
 ## Sections
 
-- [WordPress Hosting](https://wordpress-faq.com/hosting/) — 51 articles
 - [WordPress News](https://wordpress-faq.com/news/) — 248 articles
+- [WordPress Hosting](https://wordpress-faq.com/hosting/) — 51 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 336 articles
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 28 articles
 - [Plugin Compatibility](https://wordpress-faq.com/compatibility/) — 135 articles
