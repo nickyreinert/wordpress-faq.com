@@ -8,7 +8,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 
 ## Sections
 
-- [WordPress News](https://wordpress-faq.com/news/) — 249 articles
+- [WordPress News](https://wordpress-faq.com/news/) — 251 articles
 - [WordPress Hosting](https://wordpress-faq.com/hosting/) — 51 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 336 articles
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 28 articles
@@ -342,6 +342,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [Fluent Forms 6.2.15 Released](https://wordpress-faq.com/news/fluent-forms-6-2-15-released/) — <no value>
 - [Fluent Forms 6.2.16 Released](https://wordpress-faq.com/news/fluent-forms-6-2-16-released/) — <no value>
 - [Fluent Forms 6.2.17 Released](https://wordpress-faq.com/news/fluent-forms-6-2-17-released/) — <no value>
+- [Fluent Forms 6.2.18 Released](https://wordpress-faq.com/news/fluent-forms-6-2-18-released/) — <no value>
 - [Fluent Forms 6.2.8 Released](https://wordpress-faq.com/news/fluent-forms-6-2-8-released/) — <no value>
 - [Fluent Forms 6.2.9 Released](https://wordpress-faq.com/news/fluent-forms-6-2-9-released/) — <no value>
 - [Fluent Forms Review: Features and Lead Capture Capabilities](https://wordpress-faq.com/review/fluent-forms-review/) — Fluent Forms is widely regarded as a robust and efficient solution for capturing leads and managing form submissions within the WordPress ecosystem.
@@ -923,6 +924,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [Wordfence Security 9.0.1 Released](https://wordpress-faq.com/news/wordfence-9-0-1-released/) — <no value>
 - [Wordfence Security 9.0.2 Released](https://wordpress-faq.com/news/wordfence-9-0-2-released/) — <no value>
 - [Wordfence Security 9.1.1 Released](https://wordpress-faq.com/news/wordfence-9-1-1-released/) — <no value>
+- [Wordfence Security 9.2.0 Released](https://wordpress-faq.com/news/wordfence-9-2-0-released/) — <no value>
 - [Wordfence Security Plugin Review and Performance Analysis](https://wordpress-faq.com/review/wordfence-review/) — Wordfence is widely considered a reliable and user-friendly security solution for WordPress, though advanced users may prefer server-level configurations.
 - [WordPress 6.8 Released: Performance and Accessibility Improvements](https://wordpress-faq.com/news/wordpress-6-8-released/) — The community welcomes WordPress 6.8 as a solid incremental release focused on performance and editor polish, with no major breaking changes reported.
 - [WordPress 7.0.1 Maintenance Release](https://wordpress-faq.com/news/wordpress-7-0-1-maintenance-release/) — <no value>
