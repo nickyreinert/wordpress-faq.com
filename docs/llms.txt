@@ -8,7 +8,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 
 ## Sections
 
-- [WordPress News](https://wordpress-faq.com/news/) — 254 articles
+- [WordPress News](https://wordpress-faq.com/news/) — 258 articles
 - [WordPress Hosting](https://wordpress-faq.com/hosting/) — 51 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 336 articles
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 28 articles
@@ -247,6 +247,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [Elementor 3.26 Released: AI Features and Loop Builder Improvements](https://wordpress-faq.com/news/elementor-3-26-released/) — Elementor 3.26 is mostly welcomed for loop builder improvements, but the community has concerns about AI features being enabled by default and data-sharing implications.
 - [Elementor Agent Ready Website Builder 4.4.1 Released](https://wordpress-faq.com/news/elementor-4-4-1-released/) — <no value>
 - [Elementor Agent Ready Website Builder 4.4.2 Released](https://wordpress-faq.com/news/elementor-4-4-2-released/) — <no value>
+- [Elementor Agent Ready Website Builder 4.4.3 Released](https://wordpress-faq.com/news/elementor-4-4-3-released/) — <no value>
 - [Elementor and All in One SEO Compatibility Guide](https://wordpress-faq.com/compatibility/all-in-one-seo-elementor/) — Elementor and All in One SEO (AIOSEO) are fully compatible, allowing users to optimize SEO settings directly within the Elementor editor interface.
 - [Elementor and All-in-One WP Migration Compatibility](https://wordpress-faq.com/compatibility/all-in-one-wp-migration-elementor/) — Elementor and All-in-One WP Migration are generally compatible, provided that site security and file integrity are maintained during the transfer.
 - [Elementor and Autoptimize Compatibility Guide](https://wordpress-faq.com/compatibility/autoptimize-elementor/) — Elementor and Autoptimize are compatible, but users must exclude Elementor's scripts and jQuery from optimization to prevent the editor and layout from breaking.
@@ -750,6 +751,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [Polylang 3.9 Released](https://wordpress-faq.com/news/polylang-3-9-released/) — <no value>
 - [Polylang 3.9.1 Released](https://wordpress-faq.com/news/polylang-3-9-1-released/) — <no value>
 - [Polylang 3.9.2 Released](https://wordpress-faq.com/news/polylang-3-9-2-released/) — <no value>
+- [Polylang 3.9.3 Released](https://wordpress-faq.com/news/polylang-3-9-3-released/) — <no value>
 - [Polylang WordPress Plugin Review and Community Feedback](https://wordpress-faq.com/review/polylang-review/) — Polylang is widely considered a reliable and simple plugin for basic multilingual needs, though it lacks advanced features found in competitors.
 - [Rank Math and WP Rocket Sitemap Conflict](https://wordpress-faq.com/compatibility/rankmath-wp-rocket-conflict/) — The issue is caused by WP Rocket caching the sitemap, which can be resolved by adding the sitemap URL to the plugin's exclusion list.
 - [Rank Math Not Working in WordPress: Troubleshooting Guide](https://wordpress-faq.com/error/rankmath-wordpress-error/) — Rank Math issues are typically caused by conflicts with specific themes or page builders rather than the plugin itself.
@@ -762,6 +764,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [Rank Math SEO 1.0.280 Released](https://wordpress-faq.com/news/rankmath-1-0-280-released/) — <no value>
 - [Rank Math SEO 1.0.282 Released](https://wordpress-faq.com/news/rankmath-1-0-282-released/) — <no value>
 - [Rank Math SEO 1.0.283 Released](https://wordpress-faq.com/news/rankmath-1-0-283-released/) — <no value>
+- [Rank Math SEO 1.0.284 Released](https://wordpress-faq.com/news/rankmath-1-0-284-released/) — <no value>
 - [Rank Math SEO Plugin Review](https://wordpress-faq.com/review/rankmath-review/) — Rank Math is widely considered a powerful and feature-rich SEO solution for WordPress users seeking to improve their search engine rankings.
 - [Rank Math SEO Plugin Review and Analysis](https://wordpress-faq.com/review/rankmath-seo/) — Rank Math is widely considered a powerful, feature-rich SEO plugin that offers significant value, though some users find the interface overwhelming.
 - [Resolving Elementor and WPForms Plugin Conflicts](https://wordpress-faq.com/compatibility/elementor-wpforms-conflict/) — Community consensus suggests using the dedicated Elementor widget for WPForms instead of shortcodes to ensure all form features function correctly.
@@ -880,6 +883,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [UpdraftPlus 1.26.13 Released](https://wordpress-faq.com/news/updraftplus-1-26-13-released/) — <no value>
 - [UpdraftPlus 1.26.14 Released](https://wordpress-faq.com/news/updraftplus-1-26-14-released/) — <no value>
 - [UpdraftPlus 1.26.16 Released](https://wordpress-faq.com/news/updraftplus-1-26-16-released/) — <no value>
+- [UpdraftPlus 1.26.17 Released](https://wordpress-faq.com/news/updraftplus-1-26-17-released/) — <no value>
 - [UpdraftPlus 1.26.6 Released](https://wordpress-faq.com/news/updraftplus-1-26-6-released/) — <no value>
 - [UpdraftPlus 1.26.7 Released](https://wordpress-faq.com/news/updraftplus-1-26-7-released/) — <no value>
 - [UpdraftPlus 1.26.9 Released](https://wordpress-faq.com/news/updraftplus-1-26-9-released/) — <no value>
