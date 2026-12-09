@@ -8,7 +8,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 
 ## Sections
 
-- [WordPress News](https://wordpress-faq.com/news/) — 260 articles
+- [WordPress News](https://wordpress-faq.com/news/) — 262 articles
 - [WordPress Hosting](https://wordpress-faq.com/hosting/) — 51 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 336 articles
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 28 articles
@@ -27,6 +27,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [Advanced Custom Fields (ACF®) 6.8.10 Released](https://wordpress-faq.com/news/advanced-custom-fields-6-8-10-released/) — <no value>
 - [Advanced Custom Fields (ACF®) 6.8.11 Released](https://wordpress-faq.com/news/advanced-custom-fields-6-8-11-released/) — <no value>
 - [Advanced Custom Fields (ACF®) 6.8.12 Released](https://wordpress-faq.com/news/advanced-custom-fields-6-8-12-released/) — <no value>
+- [Advanced Custom Fields (ACF®) 6.8.13 Released](https://wordpress-faq.com/news/advanced-custom-fields-6-8-13-released/) — <no value>
 - [Advanced Custom Fields (ACF®) 6.8.6 Released](https://wordpress-faq.com/news/advanced-custom-fields-6-8-6-released/) — <no value>
 - [Advanced Custom Fields (ACF®) 6.8.7 Released](https://wordpress-faq.com/news/advanced-custom-fields-6-8-7-released/) — <no value>
 - [Advanced Custom Fields (ACF®) 6.8.8 Released](https://wordpress-faq.com/news/advanced-custom-fields-6-8-8-released/) — <no value>
@@ -933,6 +934,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [Wordfence Security 9.0.2 Released](https://wordpress-faq.com/news/wordfence-9-0-2-released/) — <no value>
 - [Wordfence Security 9.1.1 Released](https://wordpress-faq.com/news/wordfence-9-1-1-released/) — <no value>
 - [Wordfence Security 9.2.0 Released](https://wordpress-faq.com/news/wordfence-9-2-0-released/) — <no value>
+- [Wordfence Security 9.2.1 Released](https://wordpress-faq.com/news/wordfence-9-2-1-released/) — <no value>
 - [Wordfence Security Plugin Review and Performance Analysis](https://wordpress-faq.com/review/wordfence-review/) — Wordfence is widely considered a reliable and user-friendly security solution for WordPress, though advanced users may prefer server-level configurations.
 - [WordPress 6.8 Released: Performance and Accessibility Improvements](https://wordpress-faq.com/news/wordpress-6-8-released/) — The community welcomes WordPress 6.8 as a solid incremental release focused on performance and editor polish, with no major breaking changes reported.
 - [WordPress 7.0.1 Maintenance Release](https://wordpress-faq.com/news/wordpress-7-0-1-maintenance-release/) — <no value>

@@ -69,6 +69,25 @@ Security – ACF now validates that uploaded PDF files begin with the standard %
 ---
 
 ---
+title: Advanced Custom Fields (ACF®) 6.8.13 Released
+url: https://wordpress-faq.com/news/advanced-custom-fields-6-8-13-released/
+date: 2026-12-09
+lastmod: 2026-12-09
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, advanced-custom-fields, release, changelog, news
+What&rsquo;s new in Advanced Custom Fields (ACF®) 6.8.13 Released: 2026-12-09
+Active installations: 2,000,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog Security – Improved HTML escaping and DOM handling in ACF’s field JavaScript to prevent potential stored XSS vulnerabilities Security – Hardened JavaScript form serialization, Link fields, Flexible Content fields, and ACF Blocks V3 to prevent client-side prototype pollution Security – Hardened WYSIWYG field markup rendering to prevent potential HTML attribute injection and PHP 8 errors from special characters in field names Security – Front-end forms registered with acf_register_form() now require a valid render token (controlled by acf/form/primary_ttl) matching the form’s ID and target post_id. Allowing a registered form’s target to change between render and submit can be enabled with the new acf/form/allow_registered_target_change filter. Thanks to Michael Kim (@seslo82) for the responsible disclosure Security – Front-end acf_form() tokens are now bound to the current site on multisite networks and enforce stricter validation. Setting acf/form/meta_ttl to 0 or less now disables sibling-form token merging without affecting the primary form. Sites that cache pages containing front-end forms should clear their page cache after updating Security – Front-end acf_form() submissions and AJAX field validation now scope validation to fields granted by the rendered form or editable by the current user, with consistent capability and field group checks across form contexts. Custom forms that call acf/validate_save_post without an acf_form() token can opt out with the new acf/form/skip_ajax_grant_check filter Security – AJAX field validation now enforces a default limit of 100 unlisted top-level field keys per request (customizable with the new acf/validate_save_post/max_keys filter; server-signed form keys do not count toward the limit). In ACF PRO, ACF Blocks now validate, save, and generate JSON-LD only for fields belonging to the block’s field groups or local fields, customizable with the acf/form/block/allowed_field_keys filter Security – Block editor metabox validation handling now verifies request nonces and post edit permissions, ensuring field validation cannot be bypassed Security – acf_form() now validates the request host when building its default post-submission return URL, falling back to home_url() unless the host is permitted by WordPress’s allowed_redirect_hosts filter Security – When the [acf] shortcode displays fields outside a post or term (such as options pages, users, comments, or sites), ACF now verifies that the content’s author has edit_others_posts (or edit_user for their own profile), and restricts [acf] shortcode execution in untrusted contexts and nested field values. Terms in non-public taxonomies are also blocked, and comment and site fields now require allow_in_bindings to be explicitly enabled. Behavior can be customized with the new acf/shortcode/cross_object_capability, acf/shortcode/prevent_access_to_non_public_fields, and acf/shortcode/prevent_access_in_field_values filters Security – Password fields can no longer be displayed through the [acf] shortcode or ACF block bindings. Both the [acf] shortcode and ACF block bindings now verify field ownership and visibility before formatting values, and fields created through the acf/register-field-group Ability now default allow_in_bindings to false Security – The [acf] shortcode no longer displays fields from WooCommerce orders. The acf/shortcode/prevent_access_to_fields_on_non_public_posts filter now receives the decoded post ID array as a second argument so sites opting out for non-public posts can still keep WooCommerce orders blocked Previous releases 6.8.12
+Security – script tags in ACF Block preview HTML, including ones that load an external file, no longer run in the block editor unless the block opts in with allowDangerousPreviewScripts in block.json (or allow_dangerous_preview_scripts in acf_register_block_type()), or the site opts in with the new acf/blocks/allow_dangerous_preview_scripts filter Security – The [acf] shortcode no longer shows fields from draft or private posts referenced by a prefixed ID such as post_123 when used inside an ACF Block, or outside the loop such as in a widget on a 404 or search page Security – Icon Picker fields set to return an icon string no longer reveal the URLs of private Media Library images in the REST API New – ACF now has a new Settings page with a Features tab for turning ACF features on and off without code. In ACF PRO, the License and Updates screens are now tabs on this page. Settings defined in code are shown as “Managed via code” and can’t be changed in the UI New – Developers can add their own tabs, sections and fields to the Settings page with the new acf/settings_page/tabs, acf/settings_page/general/sections and acf/settings_page/general/{$section}/fields filters. The Features tab can be hidden with the new acf/settings/show_settings filter 6.8.11
+Security – Custom values submitted to Checkbox, Radio, and Select fields with “Save Custom Values” enabled can no longer corrupt the field’s settings or add HTML attributes to the field’s wrapper. The new acf/fields/allow_append_choices filter can be used to restrict who can add new choices to a field. Thanks to Jakub Herman via WPScan for the responsible disclosure Security – ACF now sanitizes field, field group, post type, taxonomy, and options page settings saved by users without the unfiltered_html capability. For those users, a field’s wrapper settings are limited to width, class, and id. Event handler (on*) attributes in a field’s wrapper setting are no longer output for any field, including fields registered in PHP or local JSON Security – Field values of password-protected posts are no longer shown by the [acf] shortcode, block bindings, JSON-LD output, or the REST API until the password is entered. REST responses also no longer expand a referenced password-protected post into a full post object Security – The [acf] shortcode and ACF block bindings now output only user IDs for User fields, rather than personal data such as names and email addresses. The previous output can be restored with the new acf/bindings/allow_user_data filter Security – Files uploaded through the basic uploader by users without the upload_files capability no longer generate PDF preview images or save embedded audio and video cover art. This can be changed with the new acf/upload/generate_previews filter Source Advanced Custom Fields (ACF®) on WordPress.org
+---
+
+---
 title: Advanced Custom Fields (ACF®) 6.8.6 Released
 url: https://wordpress-faq.com/news/advanced-custom-fields-6-8-6-released/
 date: 2026-07-14
@@ -22673,6 +22692,25 @@ Improvement: Added security news widget to the WordPress and Wordfence dashboard
 ---
 
 ---
+title: Wordfence Security 9.2.1 Released
+url: https://wordpress-faq.com/news/wordfence-9-2-1-released/
+date: 2026-12-09
+lastmod: 2026-12-09
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, wordfence, release, changelog, news
+What&rsquo;s new in Wordfence Security 9.2.1 Released: December 9, 2026
+Active installations: 5,000,000
+Tested up to WordPress 7.2
+Requires PHP 7.0
+Changelog Improvement: Better accuracy with the SQLi parser to reduce false positives Improvement: Updated GeoIP database Improvement: Updated CA certificate database Fix: Reduce unnecessary logging/reporting on some sites Previous releases 9.2.0 — December 2, 2026
+Improvement: Better error context preservation in WAF failure logging Improvement: Add some self-healing to WAF config read failures Improvement: Actionable configure 2FA links in emails now directly open the appropriate tab Change: Additional HTML sanitization on custom block messages Change: Include Wordfence version in false positive reporting 9.1.1 — November 10, 2026
+Improvement: Updated bundled cacert.pem Source Wordfence Security on WordPress.org
+---
+
+---
 title: Wordfence Security Plugin Review and Performance Analysis
 url: https://wordpress-faq.com/review/wordfence-review/
 date: 2026-06-06
@@ -24158,7 +24196,7 @@ sources: 1
 schema_type: CollectionPage
 tags: wordpress, plugins, themes, updates, news
 Latest versions of popular WordPress plugins and themes Version data pulled directly from the WordPress.org API on 2026-12-09.
-Plugin / theme Version Released Type Elementor Agent Ready Website Builder 4.4.3 2026-12-08 plugin Rank Math SEO 1.0.284 2026-12-08 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Kadence Security 10.0.8 2026-12-08 plugin Astra 4.14.4 2026-12-08 theme Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme Blocksy 2.1.64 2026-12-04 theme All in One SEO 5.0.6.2 2026-12-03 plugin Sucuri Security 2.8.2 2026-12-03 plugin Yoast SEO 29.0 2026-12-02 plugin Wordfence Security 9.2.0 2026-12-02 plugin Fluent Forms 6.2.18 2026-12-02 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin SureCart 4.14.0 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin LiteSpeed Cache 7.9.4 2026-11-24 plugin WP Mail SMTP by WPForms 4.10.5 2026-11-24 plugin Contact Form 7 6.2.6 2026-11-23 plugin Ninja Forms 3.16.2 2026-11-23 plugin WooCommerce 11.3.1 2026-11-19 plugin Advanced Custom Fields (ACF®) 6.8.12 2026-11-19 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin MC4WP 4.15.0 2026-11-03 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
+Plugin / theme Version Released Type Wordfence Security 9.2.1 2026-12-09 plugin Advanced Custom Fields (ACF®) 6.8.13 2026-12-09 plugin Elementor Agent Ready Website Builder 4.4.3 2026-12-08 plugin Rank Math SEO 1.0.284 2026-12-08 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Kadence Security 10.0.8 2026-12-08 plugin Astra 4.14.4 2026-12-08 theme Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme Blocksy 2.1.64 2026-12-04 theme All in One SEO 5.0.6.2 2026-12-03 plugin Sucuri Security 2.8.2 2026-12-03 plugin Yoast SEO 29.0 2026-12-02 plugin Fluent Forms 6.2.18 2026-12-02 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin SureCart 4.14.0 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin LiteSpeed Cache 7.9.4 2026-11-24 plugin WP Mail SMTP by WPForms 4.10.5 2026-11-24 plugin Contact Form 7 6.2.6 2026-11-23 plugin Ninja Forms 3.16.2 2026-11-23 plugin WooCommerce 11.3.1 2026-11-19 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin MC4WP 4.15.0 2026-11-03 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
 ---
 
 ---
