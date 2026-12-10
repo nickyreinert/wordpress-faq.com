@@ -17386,6 +17386,25 @@ Cloud Changed Health service to run asynchronously. Object Cache Dropped Store T
 ---
 
 ---
+title: LiteSpeed Cache 7.9.5 Released
+url: https://wordpress-faq.com/news/litespeed-cache-7-9-5-released/
+date: 2026-12-10
+lastmod: 2026-12-10
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, litespeed-cache, release, changelog, news
+What&rsquo;s new in LiteSpeed Cache 7.9.5 Released: Dec 10 2026
+Active installations: 7,000,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog 🌱FPO (Beta) Full Page Optimization to maximize the page score. Cloud Queue services now pause instead of dropping unsent items while an earlier request is unfinished. Cloud Queue services send all due pages per cron run, and keep a page QUIC.cloud refused for rate limiting. Page Optimize Fixed a duplicate key database error on long URLs. (oblivyoung) Page Optimize Fixed images not loading on pages with a self-closing style tag in an inline SVG. (ww1way) Page Optimize Fixed UCSS being skipped and CCSS marked as failed when a valid stylesheet starts and ends with a comment. Purge Fixed purges made during WP-Cron not reaching the server. (PR#1109) Cloud Fixed an empty usage response not clearing the earlier balance. Media Fixed WebP/AVIF replacement in nested WooCommerce gallery slides. 3rd WCML: fixed guests getting the shop currency on pages first cached in that currency. CLI Fixed multisite purges mixing tags from different blogs. Purge Multisite: purging every site by query string now needs a nonce and network permission. Previous releases 7.9.4 — Nov 24 2026
+Object Cache Flush once after the backend was unreachable. (PR#1069) GUI Fixed a dark mode flash on load. (RyansGit PR#983) Optimize litespeed_comment now also hides the HTML Minify comment. (Tobolo #1093 PR#1094) 3rd Kadence Blocks: saving a part purges related pages again. (Tobolo #1090 PR#1091) Htaccess Deactivation now removes the LiteSpeed blocks with their markers. (PR#1068) 7.9.3 — Nov 3 2026
+Object Cache Fixed repeated database queries when Memcached rejects oversized alloptions values. (Peter Wells #1076) Core Moved uninstall handling to uninstall.php to avoid unnecessary option reads on normal requests. (Contributolo PR#1078) Purge Added the litespeed_purged action for public purge tag additions. (Contributolo PR#1072) Page Optimize Prioritized the front page in CCSS, UCSS, VPI and OptimaX queues and corrected queue capacity handling. (Faisal Ahammad PR#1064) Guest Mode Fixed PHP 8.5 deprecation warnings in CIDR checks. (deltafactory PR#1080) Source LiteSpeed Cache on WordPress.org
+---
+
+---
 title: LiteSpeed Cache 8.0 Released
 url: https://wordpress-faq.com/news/litespeed-cache-8-0-released/
 date: 2026-08-05
@@ -19440,6 +19459,25 @@ Requires PHP 7.4
 Changelog New: International Shippo shipping labels now include a customs declaration, so they can be bought. Products and variants have new HS code, country of origin and manufacturer code fields. New: Each price can set its own proration method, which decides how much credit customers get for their current plan when they switch to that price. Admins can override it for a single immediate update on the subscription edit screen. Improvement: Removed Premium tags and upgrade prompts from the WordPress admin, so every feature can be used without unlocking it first. Improvement: New installs use the customizable, block-based Instant Checkout by default. Existing stores keep their current setting. Improvement: The setup guide’s “Add a product” step now completes for stores that keep priced products as drafts and sell through buy links. Improvement: Failed media uploads now show the reason, for example when the file is too large, and the media library links to the storage limits. Improvement: The proration line item is now labeled “Proration Credit” in orders, invoices and the customer dashboard. Improvement: Blocks and admin screens are ready for React 19. Fix: Closing a Stripe QR payment window (such as PayNow, PromptPay or WeChat Pay) without paying showed the order success screen. Fix: Quick Add buttons, product review buttons and other blocks could stop working on WordPress 7.2. Fix: Tutor LMS students could get duplicate enrollment emails after a purchase. Fix: A purchase on a Classic buy page could leave an extra test mode draft checkout. Previous releases 4.13.2 — November 20th, 2026
 Fix: Searchable dropdown selectors in the admin could stop working on WordPress 7.1.5. 4.13.1 — November 16th, 2026
 New: Duplicate coupons, order bumps and upsell funnels from their list or edit screen. Duplicated coupons don’t copy promotion codes, and duplicated upsell funnels start disabled. Improvement: The “No Thanks” opt-out link under the checkout email field can now be changed under Settings → Abandoned Checkout → GDPR Settings. Improvement: Shop Managers can now open SureCart Settings and manage store settings. Admin-only tabs such as Connection, Advanced, Payment Processors and AI Assistants stay hidden. Improvement: Shipping labels can be created without a recipient phone number, because some carriers (such as USPS domestic) don’t need one. A note recommends adding it, since most carriers do. Fix: Customer links that include a page path, such as checkout or subscription links from SureCart-powered apps, opened the customer dashboard home instead of the requested page since 4.11.0. Source SureCart on WordPress.org
+---
+
+---
+title: SureCart 4.14.1 Released
+url: https://wordpress-faq.com/news/surecart-4-14-1-released/
+date: 2026-12-10
+lastmod: 2026-12-10
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, surecart, release, changelog, news
+What&rsquo;s new in SureCart 4.14.1 Released: December 10th, 2026
+Active installations: 70,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog Fix: Strengthened security of the customer dashboard. Fix: Strengthened security of checkouts. Fix: Choosing a subscription’s own price after that price’s amount changed did nothing. It now offers to move the subscription to the new amount. Fix: A custom template picked for a product collection on block themes wasn’t saved. Fix: The slide-out cart’s Cart Items block didn’t show the struck-through compare-at price for sale items. Fix: The Saved Items settings toggle showed as on when the feature was disabled. Previous releases 4.14.0 — November 26th, 2026
+New: International Shippo shipping labels now include a customs declaration, so they can be bought. Products and variants have new HS code, country of origin and manufacturer code fields. New: Each price can set its own proration method, which decides how much credit customers get for their current plan when they switch to that price. Admins can override it for a single immediate update on the subscription edit screen. Improvement: Removed Premium tags and upgrade prompts from the WordPress admin, so every feature can be used without unlocking it first. Improvement: New installs use the customizable, block-based Instant Checkout by default. Existing stores keep their current setting. Improvement: The setup guide’s “Add a product” step now completes for stores that keep priced products as drafts and sell through buy links. 4.13.2 — November 20th, 2026
+Fix: Searchable dropdown selectors in the admin could stop working on WordPress 7.1.5. Source SureCart on WordPress.org
 ---
 
 ---
@@ -22313,6 +22351,23 @@ Changelog Fix – Apply offline payment gateway shipping method and virtual orde
 ---
 
 ---
+title: WooCommerce 11.3.2 Released
+url: https://wordpress-faq.com/news/woocommerce-11-3-2-released/
+date: 2026-12-10
+lastmod: 2026-12-10
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, woocommerce, release, changelog, news
+What&rsquo;s new in WooCommerce 11.3.2 Released: 2026-12-10
+Active installations: 7,000,000
+Tested up to WordPress 7.1.5
+Requires PHP 7.4
+Changelog Fix – Avoid a PHP 8.5 deprecation when checking whether Store API session state changed during checkout. #71442 Fix – Stop the Checkout block from intermittently showing a “Your cart changed during checkout” error when the page loads. #71861 Fix – Strengthen iAPI checks. #72113 Source WooCommerce on WordPress.org
+---
+
+---
 title: WooCommerce 9.8 Released: HPOS Becomes Default and Checkout Blocks Stable
 url: https://wordpress-faq.com/news/woocommerce-9-8-released/
 date: 2026-05-20
@@ -24196,7 +24251,7 @@ sources: 1
 schema_type: CollectionPage
 tags: wordpress, plugins, themes, updates, news
 Latest versions of popular WordPress plugins and themes Version data pulled directly from the WordPress.org API on 2026-12-10.
-Plugin / theme Version Released Type WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin Wordfence Security 9.2.1 2026-12-09 plugin Advanced Custom Fields (ACF®) 6.8.13 2026-12-09 plugin Elementor Agent Ready Website Builder 4.4.3 2026-12-08 plugin Rank Math SEO 1.0.284 2026-12-08 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Kadence Security 10.0.8 2026-12-08 plugin Astra 4.14.4 2026-12-08 theme Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme Blocksy 2.1.64 2026-12-04 theme All in One SEO 5.0.6.2 2026-12-03 plugin Sucuri Security 2.8.2 2026-12-03 plugin Yoast SEO 29.0 2026-12-02 plugin Fluent Forms 6.2.18 2026-12-02 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin SureCart 4.14.0 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin LiteSpeed Cache 7.9.4 2026-11-24 plugin Contact Form 7 6.2.6 2026-11-23 plugin Ninja Forms 3.16.2 2026-11-23 plugin WooCommerce 11.3.1 2026-11-19 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin MC4WP 4.15.0 2026-11-03 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
+Plugin / theme Version Released Type WooCommerce 11.3.2 2026-12-10 plugin LiteSpeed Cache 7.9.5 2026-12-10 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin SureCart 4.14.1 2026-12-10 plugin Blocksy 2.1.65 2026-12-10 theme Wordfence Security 9.2.1 2026-12-09 plugin Advanced Custom Fields (ACF®) 6.8.13 2026-12-09 plugin Elementor Agent Ready Website Builder 4.4.3 2026-12-08 plugin Rank Math SEO 1.0.284 2026-12-08 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Kadence Security 10.0.8 2026-12-08 plugin Astra 4.14.4 2026-12-08 theme Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme All in One SEO 5.0.6.2 2026-12-03 plugin Sucuri Security 2.8.2 2026-12-03 plugin Yoast SEO 29.0 2026-12-02 plugin Fluent Forms 6.2.18 2026-12-02 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin Contact Form 7 6.2.6 2026-11-23 plugin Ninja Forms 3.16.2 2026-11-23 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin MC4WP 4.15.0 2026-11-03 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
 ---
 
 ---

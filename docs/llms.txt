@@ -8,7 +8,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 
 ## Sections
 
-- [WordPress News](https://wordpress-faq.com/news/) — 263 articles
+- [WordPress News](https://wordpress-faq.com/news/) — 266 articles
 - [WordPress Hosting](https://wordpress-faq.com/hosting/) — 51 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 336 articles
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 28 articles
@@ -699,6 +699,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [Kinsta WordPress Performance and Speed Optimization Guide](https://wordpress-faq.com/hosting/kinsta-wordpress-performance/) — Performance issues on Kinsta are typically resolved by optimizing database queries, image compression, and reviewing plugin-related resource overhead.
 - [LearnDash LMS Review and Comparison](https://wordpress-faq.com/review/learndash-review/) — LearnDash is widely considered the industry standard for robust course management, though it often requires additional plugins for complex features.
 - [LiteSpeed Cache 7.8.1 Released](https://wordpress-faq.com/news/litespeed-cache-7-8-1-released/) — <no value>
+- [LiteSpeed Cache 7.9.5 Released](https://wordpress-faq.com/news/litespeed-cache-7-9-5-released/) — <no value>
 - [LiteSpeed Cache 8.0 Released](https://wordpress-faq.com/news/litespeed-cache-8-0-released/) — <no value>
 - [LiteSpeed Cache Plugin Review and Performance Analysis](https://wordpress-faq.com/review/litespeed-cache-review/) — LiteSpeed Cache is widely considered the gold standard for performance optimization when hosted on a LiteSpeed-powered server environment.
 - [Mailchimp for WordPress Review and Security Best Practices](https://wordpress-faq.com/review/mailchimp-for-wordpress/) — The plugin is a reliable tool for email integration, though developers must implement honeypots to prevent API abuse and unauthorized form submissions.
@@ -792,6 +793,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [SureCart 4.13.1 Released](https://wordpress-faq.com/news/surecart-4-13-1-released/) — <no value>
 - [SureCart 4.13.2 Released](https://wordpress-faq.com/news/surecart-4-13-2-released/) — <no value>
 - [SureCart 4.14.0 Released](https://wordpress-faq.com/news/surecart-4-14-0-released/) — <no value>
+- [SureCart 4.14.1 Released](https://wordpress-faq.com/news/surecart-4-14-1-released/) — <no value>
 - [SureCart 4.6.1 Released](https://wordpress-faq.com/news/surecart-4-6-1-released/) — <no value>
 - [SureCart 4.6.2 Released](https://wordpress-faq.com/news/surecart-4-6-2-released/) — <no value>
 - [SureCart 4.6.3 Released](https://wordpress-faq.com/news/surecart-4-6-3-released/) — <no value>
@@ -918,6 +920,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [WooCommerce 11.2.1 Released](https://wordpress-faq.com/news/woocommerce-11-2-1-released/) — <no value>
 - [WooCommerce 11.3.0 Released](https://wordpress-faq.com/news/woocommerce-11-3-0-released/) — <no value>
 - [WooCommerce 11.3.1 Released](https://wordpress-faq.com/news/woocommerce-11-3-1-released/) — <no value>
+- [WooCommerce 11.3.2 Released](https://wordpress-faq.com/news/woocommerce-11-3-2-released/) — <no value>
 - [WooCommerce 9.8 Released: HPOS Becomes Default and Checkout Blocks Stable](https://wordpress-faq.com/news/woocommerce-9-8-released/) — WooCommerce 9.8 is a landmark release making HPOS default and Checkout Blocks stable — most stores upgrade cleanly, but custom order table extensions need testing.
 - [WooCommerce Abandoned Cart Recovery Best Practices](https://wordpress-faq.com/compatibility/woocommerce-abandoned-cart-recovery/) — Klaviyo is widely considered the most reliable solution for deep WooCommerce integration and effective abandoned cart win-back automation flows.
 - [WooCommerce Abandoned Cart Recovery Solutions](https://wordpress-faq.com/comparison/woocommerce-abandoned-cart-recovery/) — Open-source plugins that allow direct ownership of WhatsApp Business API accounts are preferred over high-fee SaaS alternatives.
