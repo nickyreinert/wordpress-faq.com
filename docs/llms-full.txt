@@ -24196,7 +24196,7 @@ sources: 1
 schema_type: CollectionPage
 tags: wordpress, plugins, themes, updates, news
 Latest versions of popular WordPress plugins and themes Version data pulled directly from the WordPress.org API on 2026-12-10.
-Plugin / theme Version Released Type Wordfence Security 9.2.1 2026-12-09 plugin Advanced Custom Fields (ACF®) 6.8.13 2026-12-09 plugin Elementor Agent Ready Website Builder 4.4.3 2026-12-08 plugin Rank Math SEO 1.0.284 2026-12-08 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Kadence Security 10.0.8 2026-12-08 plugin Astra 4.14.4 2026-12-08 theme Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme Blocksy 2.1.64 2026-12-04 theme All in One SEO 5.0.6.2 2026-12-03 plugin Sucuri Security 2.8.2 2026-12-03 plugin Yoast SEO 29.0 2026-12-02 plugin Fluent Forms 6.2.18 2026-12-02 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin SureCart 4.14.0 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin LiteSpeed Cache 7.9.4 2026-11-24 plugin WP Mail SMTP by WPForms 4.10.5 2026-11-24 plugin Contact Form 7 6.2.6 2026-11-23 plugin Ninja Forms 3.16.2 2026-11-23 plugin WooCommerce 11.3.1 2026-11-19 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin MC4WP 4.15.0 2026-11-03 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
+Plugin / theme Version Released Type WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin Wordfence Security 9.2.1 2026-12-09 plugin Advanced Custom Fields (ACF®) 6.8.13 2026-12-09 plugin Elementor Agent Ready Website Builder 4.4.3 2026-12-08 plugin Rank Math SEO 1.0.284 2026-12-08 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Kadence Security 10.0.8 2026-12-08 plugin Astra 4.14.4 2026-12-08 theme Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme Blocksy 2.1.64 2026-12-04 theme All in One SEO 5.0.6.2 2026-12-03 plugin Sucuri Security 2.8.2 2026-12-03 plugin Yoast SEO 29.0 2026-12-02 plugin Fluent Forms 6.2.18 2026-12-02 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin SureCart 4.14.0 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin LiteSpeed Cache 7.9.4 2026-11-24 plugin Contact Form 7 6.2.6 2026-11-23 plugin Ninja Forms 3.16.2 2026-11-23 plugin WooCommerce 11.3.1 2026-11-19 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin MC4WP 4.15.0 2026-11-03 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
 ---
 
 ---
@@ -25265,6 +25265,25 @@ Requires PHP 7.4
 Changelog Changed: Improved input sanitization and output escaping across admin screens. Previous releases 4.10.4 — 2026-11-11
 Changed: Improved the Setup Wizard. Changed: Updated the upgrade flow from WP Mail SMTP Lite to Pro. 4.10.3 — 2026-10-20
 Changed: Improved the Setup Wizard steps. Source WP Mail SMTP by WPForms on WordPress.org
+---
+
+---
+title: WP Mail SMTP by WPForms 4.11.0 Released
+url: https://wordpress-faq.com/news/wp-mail-smtp-4-11-0-released/
+date: 2026-12-10
+lastmod: 2026-12-10
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, wp-mail-smtp, release, changelog, news
+What&rsquo;s new in WP Mail SMTP by WPForms 4.11.0 Released: 2026-12-10
+Active installations: 4,000,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog Added: AI assistants connected through the WordPress Abilities API can now send test emails and change settings. Added: New Site Health check that warns when the WP Mail SMTP uploads directory is not writable. Added: Support for email addresses with internationalized domain names (IDN), such as info@münchen.de. Changed: Improved site performance by no longer checking the plugin’s background tasks on every front-end page load. Changed: The Dashboard Widget no longer runs an extra database query on every admin dashboard load. Changed: Improved screen reader accessibility on the plugin admin pages and in the Setup Wizard. Changed: Updated Action Scheduler library to 4.2.0. Fixed: With the SMTP2GO, Mailgun, Elastic Email and Resend mailers, a sender, recipient or Reply-To name containing a double quote, comma or dot could produce a malformed address. Fixed: The From Name could not be translated with WPML, so emails in other languages kept the default-language From Name. Fixed: A fatal error could occur when another plugin replaced the WordPress mailer, and emails could bypass WP Mail SMTP in that case. The Email Test page now reports such a conflict. Fixed: The Email Test page and the Setup Wizard showed no error when a test email failed before WP Mail SMTP could send it. Fixed: When the domain check service was temporarily unavailable, the Email Test page showed a false deliverability warning with an empty error box and logged PHP warnings. Previous releases 4.10.5 — 2026-11-24
+Changed: Improved input sanitization and output escaping across admin screens. 4.10.4 — 2026-11-11
+Changed: Improved the Setup Wizard. Changed: Updated the upgrade flow from WP Mail SMTP Lite to Pro. Source WP Mail SMTP by WPForms on WordPress.org
 ---
 
 ---

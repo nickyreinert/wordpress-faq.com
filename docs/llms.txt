@@ -8,7 +8,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 
 ## Sections
 
-- [WordPress News](https://wordpress-faq.com/news/) — 262 articles
+- [WordPress News](https://wordpress-faq.com/news/) — 263 articles
 - [WordPress Hosting](https://wordpress-faq.com/hosting/) — 51 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 336 articles
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 28 articles
@@ -1043,6 +1043,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [WP Mail SMTP by WPForms 4.10.3 Released](https://wordpress-faq.com/news/wp-mail-smtp-4-10-3-released/) — <no value>
 - [WP Mail SMTP by WPForms 4.10.4 Released](https://wordpress-faq.com/news/wp-mail-smtp-4-10-4-released/) — <no value>
 - [WP Mail SMTP by WPForms 4.10.5 Released](https://wordpress-faq.com/news/wp-mail-smtp-4-10-5-released/) — <no value>
+- [WP Mail SMTP by WPForms 4.11.0 Released](https://wordpress-faq.com/news/wp-mail-smtp-4-11-0-released/) — <no value>
 - [WP Mail SMTP by WPForms 4.9.0 Released](https://wordpress-faq.com/news/wp-mail-smtp-4-9-0-released/) — <no value>
 - [WP Mail SMTP Plugin Review and Email Delivery Guide](https://wordpress-faq.com/review/wp-mail-smtp-review/) — WP Mail SMTP is widely considered the industry standard for ensuring reliable WordPress email delivery through authenticated SMTP connections.
 - [WP Rocket Review: Performance and Caching Analysis](https://wordpress-faq.com/review/wp-rocket-review/) — WP Rocket is widely considered the industry standard for WordPress caching and performance optimization due to its ease of use and effectiveness.
