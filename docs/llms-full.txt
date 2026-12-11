@@ -7993,6 +7993,25 @@ Fixes date field restrictions configurations Improves Advanced Date Configuratio
 ---
 
 ---
+title: Fluent Forms 7.0.0 Released
+url: https://wordpress-faq.com/news/fluent-forms-7-0-0-released/
+date: 2026-12-11
+lastmod: 2026-12-11
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, fluent-forms, release, changelog, news
+What&rsquo;s new in Fluent Forms 7.0.0 Released: (Date: December 11, 2026)
+Active installations: 800,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog Adds a completely redesigned admin as faster , with dark mode and in-place embed and integration setup Adds a form outline, quick-add fields and bulk field deletion Adds CAPTCHA toggles and developer hooks Improves translations and consistent Fluent Forms wording Strengthens Stripe checkout validation and protects payment secrets Improves security across form settings, submissions, coupons, uploads and imports Fixes field ordering, inactive form status and concurrent entry limits Fixes payment export decimals and doubled textarea breaks in entries and emails Fixes integration-feed saving and styling with older Pro versions Previous releases 6.2.18 — (Date: December 02, 2026)
+Adds a fluentform_form_submitted DOM event for conversion tracking Fixes a subscription plan with both a trial and a signup fee charging the fee; the trial now wins, as in the editor Improves migrator security so entries import only into the migrated form, for users with entry access Improves entry security when changing an entry’s user Improves {embed_post.*} SmartCode security for revisions, internal post types and password-protected pages 6.2.17 — (Date: November 02, 2026)
+Fixes Turnstile sometimes not rendering Fixes Slack and Discord sometimes missing field data on multi-integration submissions Fixes Slack dropping a field answered with “0” Improves security of Mailchimp API key validation Fixes form re-import overwriting forms a manager can’t access Source Fluent Forms on WordPress.org
+---
+
+---
 title: Fluent Forms Review: Features and Lead Capture Capabilities
 url: https://wordpress-faq.com/review/fluent-forms-review/
 date: 2026-06-06
@@ -24251,7 +24270,7 @@ sources: 1
 schema_type: CollectionPage
 tags: wordpress, plugins, themes, updates, news
 Latest versions of popular WordPress plugins and themes Version data pulled directly from the WordPress.org API on 2026-12-11.
-Plugin / theme Version Released Type WooCommerce 11.3.2 2026-12-10 plugin LiteSpeed Cache 7.9.5 2026-12-10 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin SureCart 4.14.1 2026-12-10 plugin Blocksy 2.1.65 2026-12-10 theme Wordfence Security 9.2.1 2026-12-09 plugin Advanced Custom Fields (ACF®) 6.8.13 2026-12-09 plugin Elementor Agent Ready Website Builder 4.4.3 2026-12-08 plugin Rank Math SEO 1.0.284 2026-12-08 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Kadence Security 10.0.8 2026-12-08 plugin Astra 4.14.4 2026-12-08 theme Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme All in One SEO 5.0.6.2 2026-12-03 plugin Sucuri Security 2.8.2 2026-12-03 plugin Yoast SEO 29.0 2026-12-02 plugin Fluent Forms 6.2.18 2026-12-02 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin Contact Form 7 6.2.6 2026-11-23 plugin Ninja Forms 3.16.2 2026-11-23 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin MC4WP 4.15.0 2026-11-03 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
+Plugin / theme Version Released Type Fluent Forms 7.0.0 2026-12-11 plugin WooCommerce 11.3.2 2026-12-10 plugin LiteSpeed Cache 7.9.5 2026-12-10 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin SureCart 4.14.1 2026-12-10 plugin Blocksy 2.1.65 2026-12-10 theme Wordfence Security 9.2.1 2026-12-09 plugin Advanced Custom Fields (ACF®) 6.8.13 2026-12-09 plugin Elementor Agent Ready Website Builder 4.4.3 2026-12-08 plugin Rank Math SEO 1.0.284 2026-12-08 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Kadence Security 10.0.8 2026-12-08 plugin Astra 4.14.4 2026-12-08 theme Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme All in One SEO 5.0.6.2 2026-12-03 plugin Sucuri Security 2.8.2 2026-12-03 plugin Yoast SEO 29.0 2026-12-02 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin Contact Form 7 6.2.6 2026-11-23 plugin Ninja Forms 3.16.2 2026-11-23 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin MC4WP 4.15.0 2026-11-03 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
 ---
 
 ---

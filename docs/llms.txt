@@ -8,7 +8,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 
 ## Sections
 
-- [WordPress News](https://wordpress-faq.com/news/) — 266 articles
+- [WordPress News](https://wordpress-faq.com/news/) — 267 articles
 - [WordPress Hosting](https://wordpress-faq.com/hosting/) — 51 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 336 articles
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 28 articles
@@ -349,6 +349,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [Fluent Forms 6.2.18 Released](https://wordpress-faq.com/news/fluent-forms-6-2-18-released/) — <no value>
 - [Fluent Forms 6.2.8 Released](https://wordpress-faq.com/news/fluent-forms-6-2-8-released/) — <no value>
 - [Fluent Forms 6.2.9 Released](https://wordpress-faq.com/news/fluent-forms-6-2-9-released/) — <no value>
+- [Fluent Forms 7.0.0 Released](https://wordpress-faq.com/news/fluent-forms-7-0-0-released/) — <no value>
 - [Fluent Forms Review: Features and Lead Capture Capabilities](https://wordpress-faq.com/review/fluent-forms-review/) — Fluent Forms is widely regarded as a robust and efficient solution for capturing leads and managing form submissions within the WordPress ecosystem.
 - [Flywheel WordPress Hosting Review](https://wordpress-faq.com/hosting/flywheel-hosting/) — Flywheel is considered a solid, user-friendly managed hosting option, though recent corporate shifts have caused some concern among long-term users.
 - [Flywheel WordPress Hosting Review and Community Feedback](https://wordpress-faq.com/hosting/flywheel-hosting-review/) — Flywheel is generally considered a capable managed host, though recent forced migrations to WP Engine have caused concern among some users.
