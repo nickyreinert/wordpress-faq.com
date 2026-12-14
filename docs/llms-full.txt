@@ -17963,6 +17963,25 @@ show translated text in places that stayed in English because of incorrect text 
 ---
 
 ---
+title: Ninja Forms 3.16.3 Released
+url: https://wordpress-faq.com/news/ninja-forms-3-16-3-released/
+date: 2026-12-14
+lastmod: 2026-12-14
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, ninja-forms, release, changelog, news
+What&rsquo;s new in Ninja Forms 3.16.3 Released: (14 December 2026)
+Active installations: 500,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog enforce word and character limits on Paragraph fields that use the rich text editor enforce word limits when text is pasted into a field put typed characters in the first open slot of a phone, date or custom input mask, and refuse a half-filled mask when the form is submitted show the right live total for calculations that use sqrt(), abs() or scientific notation such as 1.5e3 save the same calculation total the visitor sees when a bracket or function comes directly before another value stop a calculation whose Decimal Places setting holds only a space from blocking submissions on PHP 8 apply weekday labels set through the ninja_forms_i18n_front_end filter to the Date field calendar keep the Layout &amp; Styles colours on a focused dropdown when Opinionated Styles are on, and show focus with a ring instead place the error and success icons and the dropdown arrow on the left of fields on right-to-left sites with Opinionated Styles stop a browser console error when a reCAPTCHA widget is redrawn repair Google Analytics 4 event names built from merge tags so Google accepts them show apostrophes and other characters exactly as typed in email subject lines Previous releases 3.16.2 — (23 November 2026)
+send events from the Google Analytics 4 action again, for both its GA4 and Tag Manager methods save the correct result for a calculation that uses another calculation listed below it use a Hidden field’s saved value in calculations and payment totals, unless a Conditional Logic rule sets it count submissions the same way in calculations as in emails, including the submission being made and leaving out trashed submissions number uploaded files with the entry’s own number when {submission:sequence} is used in the file name 3.16.1 — (09 November 2026)
+let a form be submitted again after a form-level message, such as a cancelled payment, without reloading the page show a message and release the Submit button when a submission fails because of a lost connection or an unreadable server reply clear a typed date that doesn’t match the field’s format and show the invalid date message, instead of silently changing it to a different date show the invalid date message the first time an invalid date is typed write the long date format in the word order of the site’s language Source Ninja Forms on WordPress.org
+---
+
+---
 title: Ninja Forms Review: Features and Common Conflicts
 url: https://wordpress-faq.com/review/ninja-forms-review/
 date: 2026-07-23
@@ -24270,7 +24289,7 @@ sources: 1
 schema_type: CollectionPage
 tags: wordpress, plugins, themes, updates, news
 Latest versions of popular WordPress plugins and themes Version data pulled directly from the WordPress.org API on 2026-12-14.
-Plugin / theme Version Released Type Fluent Forms 7.0.0 2026-12-11 plugin WooCommerce 11.3.2 2026-12-10 plugin LiteSpeed Cache 7.9.5 2026-12-10 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin SureCart 4.14.1 2026-12-10 plugin Blocksy 2.1.65 2026-12-10 theme Wordfence Security 9.2.1 2026-12-09 plugin Advanced Custom Fields (ACF®) 6.8.13 2026-12-09 plugin Elementor Agent Ready Website Builder 4.4.3 2026-12-08 plugin Rank Math SEO 1.0.284 2026-12-08 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Kadence Security 10.0.8 2026-12-08 plugin Astra 4.14.4 2026-12-08 theme Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme All in One SEO 5.0.6.2 2026-12-03 plugin Sucuri Security 2.8.2 2026-12-03 plugin Yoast SEO 29.0 2026-12-02 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin Contact Form 7 6.2.6 2026-11-23 plugin Ninja Forms 3.16.2 2026-11-23 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin MC4WP 4.15.0 2026-11-03 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
+Plugin / theme Version Released Type Yoast SEO 29.1 2026-12-14 plugin MC4WP 4.15.0 2026-12-14 plugin Ninja Forms 3.16.3 2026-12-14 plugin Fluent Forms 7.0.0 2026-12-11 plugin WooCommerce 11.3.2 2026-12-10 plugin LiteSpeed Cache 7.9.5 2026-12-10 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin SureCart 4.14.1 2026-12-10 plugin Blocksy 2.1.65 2026-12-10 theme Wordfence Security 9.2.1 2026-12-09 plugin Advanced Custom Fields (ACF®) 6.8.13 2026-12-09 plugin Elementor Agent Ready Website Builder 4.4.3 2026-12-08 plugin Rank Math SEO 1.0.284 2026-12-08 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Kadence Security 10.0.8 2026-12-08 plugin Astra 4.14.4 2026-12-08 theme Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme All in One SEO 5.0.6.2 2026-12-03 plugin Sucuri Security 2.8.2 2026-12-03 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin Contact Form 7 6.2.6 2026-11-23 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
 ---
 
 ---
@@ -25685,6 +25704,24 @@ Tested up to WordPress 7.2
 Requires PHP 7.4
 Changelog Adds a sidebar-only mode for the block editor, so Yoast SEO can save your SEO data without the metabox below your content. It’s off by default, and developers can turn it on with the wpseo_disable_metabox_in_block_editor filter. Learn how to turn it on in our developer portal. Introduces two new Yoast abilities that let agents get and set SEO data for specific author archives. Improves how Yoast abilities explain their responses, settings and limitations to agents. Improves the way we describe post titles and term names to agents to cover cases where custom breadcrumb titles are set. Improves the way we describe to agents how to use permalinks to get and set SEO data of specific posts and terms. Makes the MyYoast connection available on all sites. Styles the XML sitemaps with a CSS stylesheet. Adds an “Edit in bulk” call-to-action button to the “Improve default meta descriptions” task in the task list, linking directly to the bulk editor. Fixes a bug where configuration notices were dismissed by users without settings access. Props to @jdevalk. Fixes a bug where dismissed notifications were restored without request verification. Props to @jdevalk. Fixes a bug where elements other than the intended settings tab were clicked when the URL fragment contained selector syntax. Props to jellyo. Fixes a bug where PHP deprecation notices were logged when editing a post on PHP 8.5 and later. Previous releases 28.9
 Adds five new image alt text SEO assessments (alt text length, duplicate alt text, redundant phrase in alt text, non-descriptive alt text, and keyphrase stuffing in alt text), removes the Keyphrase in image alt attributes assessment, and extends the bulk editor with image alt text filters. Introduces a new Yoast ability that lets agents update author Schema data. Introduces two new Yoast abilities that let agents get and set SEO data for specific terms. Introduces two new Yoast abilities that let agents get and set SEO settings for archives, special pages and non-static homepages. Fixes a bug where the abilities to read and write the SEO data of posts could not find a static homepage by its URL. Source Yoast SEO on WordPress.org
+---
+
+---
+title: Yoast SEO 29.1 Released
+url: https://wordpress-faq.com/news/yoast-seo-29-1-released/
+date: 2026-12-14
+lastmod: 2026-12-14
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, yoast-seo, release, changelog, news
+What&rsquo;s new in Yoast SEO 29.1 Released: 2026-12-14
+Active installations: 10,000,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog Improves Yoast abilities that enable features to better inform users and agents when said features are disabled programmatically. Introduces a new Yoast ability that lets agents read author Schema data. Introduces a new Yoast ability to allow agents to read Site representation settings. Introduces a Yoast ability that lets agents get the status of Yoast SEO data optimization. Introduces a Yoast ability to get the status of features like the llms.txt feature or the XML sitemap feature. Fixes a bug where the keyphrase in slug assessment showed a false negative when the focus keyphrase contained a period. Props to @ikamal7. Fixes a bug where the post editor logged a wp.compose.pure deprecation warning on WordPress 7.1. Props to @faisalahammad. Aligns the yoast-seo/update-post-seo-data ability with the settings UI for WooCommerce products. Improves compatibility with WooCommerce 11.4 by keeping the og:type set by Yoast SEO on the shop page, products and product category, brand and tag pages. Previous releases 29.0
+Adds a sidebar-only mode for the block editor, so Yoast SEO can save your SEO data without the metabox below your content. It’s off by default, and developers can turn it on with the wpseo_disable_metabox_in_block_editor filter. Learn how to turn it on in our developer portal. Introduces two new Yoast abilities that let agents get and set SEO data for specific author archives. Improves how Yoast abilities explain their responses, settings and limitations to agents. Improves the way we describe post titles and term names to agents to cover cases where custom breadcrumb titles are set. Improves the way we describe to agents how to use permalinks to get and set SEO data of specific posts and terms. Source Yoast SEO on WordPress.org
 ---
 
 ---
