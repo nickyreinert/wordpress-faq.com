@@ -18923,6 +18923,23 @@ Changelog Fixed anchor links in the Table of Contents Block, which were not work
 ---
 
 ---
+title: Rank Math SEO 1.0.285 Released
+url: https://wordpress-faq.com/news/rankmath-1-0-285-released/
+date: 2026-12-14
+lastmod: 2026-12-14
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, rankmath, release, changelog, news
+What&rsquo;s new in Rank Math SEO 1.0.285 Released: [Dec 14, 2026]
+Active installations: 4,000,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog Added [HUGE!] AI Visibility now includes one free analysis, so any connected Rank Math account can view the AI Visibility score of their brand, how AI tools describe it, and which competitors they mention alongside it. Fixed Schema Generator issue where adding or editing a Schema in the block editor did not activate the post Save button. Fixed Content AI History tab that continued to display old entries after clearing the history, until the page was refreshed. Source Rank Math SEO on WordPress.org
+---
+
+---
 title: Rank Math SEO Plugin Review
 url: https://wordpress-faq.com/review/rankmath-review/
 date: 2026-07-22
@@ -24289,7 +24306,7 @@ sources: 1
 schema_type: CollectionPage
 tags: wordpress, plugins, themes, updates, news
 Latest versions of popular WordPress plugins and themes Version data pulled directly from the WordPress.org API on 2026-12-14.
-Plugin / theme Version Released Type Yoast SEO 29.1 2026-12-14 plugin MC4WP 4.15.0 2026-12-14 plugin Ninja Forms 3.16.3 2026-12-14 plugin Fluent Forms 7.0.0 2026-12-11 plugin WooCommerce 11.3.2 2026-12-10 plugin LiteSpeed Cache 7.9.5 2026-12-10 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin SureCart 4.14.1 2026-12-10 plugin Blocksy 2.1.65 2026-12-10 theme Wordfence Security 9.2.1 2026-12-09 plugin Advanced Custom Fields (ACF®) 6.8.13 2026-12-09 plugin Elementor Agent Ready Website Builder 4.4.3 2026-12-08 plugin Rank Math SEO 1.0.284 2026-12-08 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Kadence Security 10.0.8 2026-12-08 plugin Astra 4.14.4 2026-12-08 theme Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme All in One SEO 5.0.6.2 2026-12-03 plugin Sucuri Security 2.8.2 2026-12-03 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin Contact Form 7 6.2.6 2026-11-23 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
+Plugin / theme Version Released Type Yoast SEO 29.1 2026-12-14 plugin Rank Math SEO 1.0.285 2026-12-14 plugin MC4WP 4.15.0 2026-12-14 plugin Ninja Forms 3.16.3 2026-12-14 plugin Fluent Forms 7.0.0 2026-12-11 plugin WooCommerce 11.3.2 2026-12-10 plugin LiteSpeed Cache 7.9.5 2026-12-10 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin SureCart 4.14.1 2026-12-10 plugin Blocksy 2.1.65 2026-12-10 theme Wordfence Security 9.2.1 2026-12-09 plugin Advanced Custom Fields (ACF®) 6.8.13 2026-12-09 plugin Elementor Agent Ready Website Builder 4.4.3 2026-12-08 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Kadence Security 10.0.8 2026-12-08 plugin Astra 4.14.4 2026-12-08 theme Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme All in One SEO 5.0.6.2 2026-12-03 plugin Sucuri Security 2.8.2 2026-12-03 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin Contact Form 7 6.2.6 2026-11-23 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
 ---
 
 ---
