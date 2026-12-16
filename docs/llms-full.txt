@@ -19993,6 +19993,21 @@ Source The First AI Leaders Graduates — WordPress.org News
 ---
 
 ---
+title: The WordPress Ski Club Collection Is Now Available
+url: https://wordpress-faq.com/news/the-wordpress-ski-club-collection-is-now-available/
+date: 2026-12-16
+lastmod: 2026-12-16
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, core, news, release
+The WordPress Ski Club Collection Is Now Available The new WordPress Ski Club collection is available at WordPress Mercantile. Enjoy free shipping on orders over $50 USD through Sunday, December 20, 2026, wherever we ship. It’s been a year of building, publishing, contributing, and connecting. From WordCamps around the world to the countless projects brought to life on the open web, there’s plenty…
+Announced on the official WordPress.org news blog on 2026-12-16.
+Source The WordPress Ski Club Collection Is Now Available — WordPress.org News
+---
+
+---
 title: Troubleshooting All in One SEO Conflicts in WordPress
 url: https://wordpress-faq.com/compatibility/all-in-one-seo-conflict/
 date: 2026-06-12

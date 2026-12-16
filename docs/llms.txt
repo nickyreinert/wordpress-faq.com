@@ -8,7 +8,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 
 ## Sections
 
-- [WordPress News](https://wordpress-faq.com/news/) — 275 articles
+- [WordPress News](https://wordpress-faq.com/news/) — 276 articles
 - [WordPress Hosting](https://wordpress-faq.com/hosting/) — 51 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 336 articles
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 28 articles
@@ -821,6 +821,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [SureCart 4.9.6 Released](https://wordpress-faq.com/news/surecart-4-9-6-released/) — <no value>
 - [SureCart and WooCommerce Compatibility Guide](https://wordpress-faq.com/compatibility/surecart-woocommerce-compatibility/) — Running SureCart and WooCommerce in parallel is not recommended due to significant shop page and theme conflicts.
 - [The First AI Leaders Graduates](https://wordpress-faq.com/news/the-first-ai-leaders-graduates/) — <no value>
+- [The WordPress Ski Club Collection Is Now Available](https://wordpress-faq.com/news/the-wordpress-ski-club-collection-is-now-available/) — <no value>
 - [Troubleshooting All in One SEO Conflicts in WordPress](https://wordpress-faq.com/compatibility/all-in-one-seo-conflict/) — Conflicts are typically resolved by flushing permalinks, checking for plugin overlaps, or rolling back to a stable version if a recent update is buggy.
 - [Troubleshooting All in One SEO Issues in WordPress](https://wordpress-faq.com/error/all-in-one-seo-wordpress-troubleshooting/) — Most All in One SEO issues stem from plugin conflicts or server-level security rules blocking Google's inspection tools rather than the plugin itself.
 - [Troubleshooting All In One SEO Plugin Conflicts](https://wordpress-faq.com/error/all-in-one-seo-conflict/) — Plugin conflicts are usually resolved by disabling other plugins one by one to isolate the specific source of the error.
