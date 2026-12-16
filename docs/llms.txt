@@ -8,7 +8,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 
 ## Sections
 
-- [WordPress News](https://wordpress-faq.com/news/) — 274 articles
+- [WordPress News](https://wordpress-faq.com/news/) — 275 articles
 - [WordPress Hosting](https://wordpress-faq.com/hosting/) — 51 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 336 articles
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 28 articles
@@ -715,6 +715,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [MC4WP 4.14.0 Released](https://wordpress-faq.com/news/mailchimp-for-wordpress-4-14-0-released/) — <no value>
 - [MC4WP 4.14.1 Released](https://wordpress-faq.com/news/mailchimp-for-wordpress-4-14-1-released/) — <no value>
 - [MC4WP 4.15.0 Released](https://wordpress-faq.com/news/mailchimp-for-wordpress-4-15-0-released/) — <no value>
+- [MC4WP 4.15.1 Released](https://wordpress-faq.com/news/mailchimp-for-wordpress-4-15-1-released/) — <no value>
 - [MemberPress Review and Membership Plugin Comparison](https://wordpress-faq.com/review/memberpress-review/) — MemberPress is considered a reliable and scalable choice for building membership platforms on WordPress when paired with modular integrations.
 - [Namecheap vs SiteGround WordPress Hosting Comparison](https://wordpress-faq.com/comparison/namecheap-siteground-hosting/) — SiteGround is generally preferred for managed WordPress performance, while Namecheap is often chosen for budget-friendly entry-level hosting.
 - [Ninja Forms 3.14.11 Released](https://wordpress-faq.com/news/ninja-forms-3-14-11-released/) — <no value>
