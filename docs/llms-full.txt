@@ -486,6 +486,25 @@ Updated: Sitemaps keep their styled, readable browser view now that Chrome is re
 ---
 
 ---
+title: All in One SEO 5.0.7 Released
+url: https://wordpress-faq.com/news/all-in-one-seo-5-0-7-released/
+date: 2026-12-17
+lastmod: 2026-12-17
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, all-in-one-seo, release, changelog, news
+What&rsquo;s new in All in One SEO 5.0.7 Released: 2026-12-17
+Active installations: 2,000,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog New: The AI Image Generator now offers OpenAI’s GPT Image 2.6 Flare (fast) and GPT Image 2.6 Sunburst (detailed) models, replacing GPT Image 2. Updated: Posts now use the first available image as their default Facebook and X (Twitter) image, so posts without an image of their own still get one. Updated: The FAQ and Key Points blocks are ready for WordPress 7.2 and no longer show a deprecation warning in the block editor. Updated: Buttons in AIOSEO notifications can now link to sites other than aioseo.com. Fixed: TruSEO could score an embed’s loading placeholder as content, count embeds as videos when WordPress can’t show them as one, or lose additional keywords while an analysis was running. Fixed: TruSEO now counts videos embedded by pasting their URL in the Classic Editor, and videos added with the [video] or [embed] shortcode. Fixed: The TruSEO Page Analysis highlighter could break tables in the Classic Editor. Fixed: The spelling check no longer flags a word when only part of it is formatted, such as a bold first letter or a drop cap, and fixes and highlights now work on these words in Divi, WPBakery and Elementor V4 too. Fixed: The network admin could say no valid license key was added, even with a valid network license. Fixed: Duplicate SEO data rows could repeat entries in the sitemaps, llms.txt and llms-full.txt, and stall the image sitemap scan. Fixed: Migrating from older AIOSEO versions could create duplicate SEO data rows for posts and terms. Fixed: The styled taxonomy sitemap could show a total of 1. Previous releases 5.0.6.2
+Fixed: Improved security protections for notifications. 5.0.6.1
+Fixed: Google Search Console no longer reports an “Invalid XML tag” error for sitemaps. Source All in One SEO on WordPress.org
+---
+
+---
 title: All in One SEO Review: Features and Community Consensus
 url: https://wordpress-faq.com/review/all-in-one-seo-review/
 date: 2026-07-22
@@ -19954,6 +19973,25 @@ Improvement: The MCP settings tab now installs the MCP Adapter plugin from WordP
 ---
 
 ---
+title: SureCart 5.0.0 Released
+url: https://wordpress-faq.com/news/surecart-5-0-0-released/
+date: 2026-12-17
+lastmod: 2026-12-17
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, surecart, release, changelog, news
+What&rsquo;s new in SureCart 5.0.0 Released: December 17th, 2026
+Active installations: 70,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog New: AI Content Builder lets your AI assistant design shop, collection and product pages, the header, footer and cart drawer, instant checkout, the checkout and customer dashboard pages, and your own pages, using your real products and SureCart blocks. New: Edit with AI in the admin bar lets you change wording and store element settings directly on the page, and leave notes your AI assistant can apply with one copied prompt. New: Customizable Customer Dashboard. Design every dashboard screen (overview, orders, plans, downloads, licenses, billing, payment methods and account) with blocks in the Site Editor. Preview it from the admin bar, only you see the preview, then turn it on for customers when you’re ready. New: 20+ customer dashboard blocks, including Customer List, Customer Field, Customer Action, Cancel Plan, Plan Switcher, Add Payment Method, Billing Details, Account and Password forms, Login, Navigation and Breadcrumbs. New: Install SureCart in Claude Desktop as a one-click extension from Settings → AI Assistants. New: The setup guide and Brand settings offer to build or redesign your store with your AI assistant. New: AI assistants can set up product variants, product galleries, collections, draft products and compare-at prices. New: AI assistants can update many products at once, and can change more product details, including status, slug, SKU, stock, tax, shipping, reviews, licensing, weight and dimensions. New: Variant pills can show image swatches with captions. New: Price Selector rows can target subscription or one-time prices, and a new Selected Price Name block shows the chosen price’s name. New: The Sticky Purchase bar can be built from other blocks and appears when the page’s buy button scrolls out of view. New: Product Quantity increase and decrease buttons can hold custom content. Previous releases 4.14.1 — December 10th, 2026
+Fix: Strengthened security of the customer dashboard. Fix: Strengthened security of checkouts. Fix: Choosing a subscription’s own price after that price’s amount changed did nothing. It now offers to move the subscription to the new amount. Fix: A custom template picked for a product collection on block themes wasn’t saved. Fix: The slide-out cart’s Cart Items block didn’t show the struck-through compare-at price for sale items. 4.14.0 — November 26th, 2026
+New: International Shippo shipping labels now include a customs declaration, so they can be bought. Products and variants have new HS code, country of origin and manufacturer code fields. New: Each price can set its own proration method, which decides how much credit customers get for their current plan when they switch to that price. Admins can override it for a single immediate update on the subscription edit screen. Improvement: Removed Premium tags and upgrade prompts from the WordPress admin, so every feature can be used without unlocking it first. Improvement: New installs use the customizable, block-based Instant Checkout by default. Existing stores keep their current setting. Improvement: The setup guide’s “Add a product” step now completes for stores that keep priced products as drafts and sell through buy links. Source SureCart on WordPress.org
+---
+
+---
 title: SureCart and WooCommerce Compatibility Guide
 url: https://wordpress-faq.com/compatibility/surecart-woocommerce-compatibility/
 date: 2026-06-05
@@ -24412,7 +24450,7 @@ sources: 1
 schema_type: CollectionPage
 tags: wordpress, plugins, themes, updates, news
 Latest versions of popular WordPress plugins and themes Version data pulled directly from the WordPress.org API on 2026-12-17.
-Plugin / theme Version Released Type MC4WP 4.15.1 2026-12-16 plugin Astra 4.14.5 2026-12-16 theme Fluent Forms 7.0.1 2026-12-15 plugin Yoast SEO 29.1 2026-12-14 plugin Rank Math SEO 1.0.285 2026-12-14 plugin Advanced Custom Fields (ACF®) 6.8.13.1 2026-12-14 plugin Kadence Security 10.0.9 2026-12-14 plugin Ninja Forms 3.16.3 2026-12-14 plugin WooCommerce 11.3.2 2026-12-10 plugin LiteSpeed Cache 7.9.5 2026-12-10 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin SureCart 4.14.1 2026-12-10 plugin Blocksy 2.1.65 2026-12-10 theme Wordfence Security 9.2.1 2026-12-09 plugin Elementor Agent Ready Website Builder 4.4.3 2026-12-08 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme All in One SEO 5.0.6.2 2026-12-03 plugin Sucuri Security 2.8.2 2026-12-03 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin Contact Form 7 6.2.6 2026-11-23 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
+Plugin / theme Version Released Type All in One SEO 5.0.7 2026-12-17 plugin SureCart 5.0.0 2026-12-17 plugin MC4WP 4.15.1 2026-12-16 plugin Astra 4.14.5 2026-12-16 theme Fluent Forms 7.0.1 2026-12-15 plugin Yoast SEO 29.1 2026-12-14 plugin Rank Math SEO 1.0.285 2026-12-14 plugin Advanced Custom Fields (ACF®) 6.8.13.1 2026-12-14 plugin Kadence Security 10.0.9 2026-12-14 plugin Ninja Forms 3.16.3 2026-12-14 plugin WooCommerce 11.3.2 2026-12-10 plugin LiteSpeed Cache 7.9.5 2026-12-10 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin Blocksy 2.1.65 2026-12-10 theme Wordfence Security 9.2.1 2026-12-09 plugin Elementor Agent Ready Website Builder 4.4.3 2026-12-08 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme Sucuri Security 2.8.2 2026-12-03 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin Contact Form 7 6.2.6 2026-11-23 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
 ---
 
 ---
