@@ -17023,6 +17023,34 @@ Reddit Sources If you aren&rsquo;t using FAQ Schema to get recommended by AI, yo
 
 ---
 title: Is WordPress Free to Use? Understanding Costs
+url: https://wordpress-faq.com/core/wordpress-free-usage/
+date: 2026-12-18
+lastmod: 2026-12-18
+verdict: The WordPress software itself is free, but hosting and additional services incur costs.
+confidence: high
+sources: 8
+schema_type: FAQPage
+tags: ecommerce, hosting, security
+faq:
+  - q: Is WordPress software free?
+    a: Yes, the WordPress.org software is free and open-source, allowing you to download and install it on your own server without licensing fees.
+  - q: What costs are associated with WordPress?
+    a: While the software is free, you must pay for web hosting, a domain name, and potentially premium themes or plugins to extend functionality.
+  - q: Is WordPress.com the same as WordPress.org?
+    a: No, WordPress.org is the self-hosted software, while WordPress.com is a commercial hosting service with different pricing tiers.
+The WordPress software itself is free, but hosting and additional services incur costs. Based on 8 community reports.
+Linked sources: 9.
+Known Issues Hosting costs are mandatory Premium plugins and themes are often required Domain registration fees apply Community Q&amp;A Is WordPress software free?
+Yes, the WordPress.org software is free and open-source, allowing you to download and install it on your own server without licensing fees.
+What costs are associated with WordPress?
+While the software is free, you must pay for web hosting, a domain name, and potentially premium themes or plugins to extend functionality.
+Is WordPress.com the same as WordPress.org?
+No, WordPress.org is the self-hosted software, while WordPress.com is a commercial hosting service with different pricing tiers.
+Reddit Sources How to protect a WooCommerce store against bots and spam (r/woocommerce) Has Meta for WooCommerce catalog sync spiked CPU for you — and what did you replace it with? (r/woocommerce) I turned my Claude Code + Codex + Docker setup into a free kit that Claude walks you through (r/woocommerce) Where to get free help with Problems with WooCommerce (r/woocommerce) One store took 0.55 s just to start every page, and it wasn&rsquo;t the plugins. Happy to check 5 more stores for free (r/woocommerce) My Claude Desktop setup for working on several e-commerce stores at once, after hitting usage limits too many times (includes a handoff your Claude can follow to set it up) (r/woocommerce) I tested a stock WooCommerce shop for accessibility. The content was clean; the theme and shop templates weren&rsquo;t (r/woocommerce) I created my First AI plugin at the age of 15! (r/woocommerce) New plugin marketing suggession (r/woocommerce)
+---
+
+---
+title: Is WordPress Free to Use? Understanding Costs
 url: https://wordpress-faq.com/howto/wordpress-pricing-usage/
 date: 2026-07-05
 lastmod: 2026-07-05
