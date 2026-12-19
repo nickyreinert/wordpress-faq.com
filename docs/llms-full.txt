@@ -24446,6 +24446,34 @@ Reddit Sources I rebuilt my WordPress cache + speed optimization plugin from scr
 ---
 
 ---
+title: WordPress Lazy Loading Images: Performance and SEO Guide
+url: https://wordpress-faq.com/compatibility/wordpress-lazy-loading-images/
+date: 2026-12-19
+lastmod: 2026-12-19
+verdict: Native lazy loading is recommended for most WordPress sites to improve Core Web Vitals and overall page speed performance.
+confidence: medium
+sources: 8
+schema_type: FAQPage
+tags: performance, seo, images, speed, caching
+faq:
+  - q: Does WordPress support lazy loading by default?
+    a: Yes, WordPress includes native lazy loading for images since version 5.5, which automatically adds the loading='lazy' attribute to image tags.
+  - q: Why are my images not loading in Chrome?
+    a: This is often caused by CORS policy issues if your image URLs are still pointing to an IP address instead of your domain name.
+  - q: How do I fix broken image links after moving my site?
+    a: You can use a search-and-replace plugin like Velvet Blues Update URLs to safely update all image paths from your old IP or domain to the new one.
+Native lazy loading is recommended for most WordPress sites to improve Core Web Vitals and overall page speed performance. Based on 8 community reports.
+Linked sources: 9.
+Known Issues CORS policy blocking images on IP-based URLs Mixed content issues after site migration Lighthouse score penalties from excessive script execution Community Q&amp;A Does WordPress support lazy loading by default?
+Yes, WordPress includes native lazy loading for images since version 5.5, which automatically adds the loading=&lsquo;lazy&rsquo; attribute to image tags.
+Why are my images not loading in Chrome?
+This is often caused by CORS policy issues if your image URLs are still pointing to an IP address instead of your domain name.
+How do I fix broken image links after moving my site?
+You can use a search-and-replace plugin like Velvet Blues Update URLs to safely update all image paths from your old IP or domain to the new one.
+Reddit Sources Don&rsquo;t obsess over Lighthouse scores. (r/webdev) HubSpot. Is it a good CMS or the worst CMS on the market? You tell me. (r/webdev) Cache heavy paginated category pages (E-Commerce) (r/webdev) Choosing a stack for small static websites (r/webdev) Wordpress - chrome image issues (r/webdev) Best approach for relatively simple Wordpress site/SPA (r/webdev) WordPress 5.4 Will Add Lazy-Loading to All Images - YTC (r/webdev) We are starting a web development agency and need help to review the workflow (r/webdev) Gaming Google - (SEO) The perfect lighthouse score (r/webdev)
+---
+
+---
 title: WordPress Local Development Setup Guide
 url: https://wordpress-faq.com/howto/wordpress-local-development-setup/
 date: 2026-06-03

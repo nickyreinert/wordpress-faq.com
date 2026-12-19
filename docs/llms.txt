@@ -8,7 +8,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 
 ## Sections
 
-- [Plugin Compatibility](https://wordpress-faq.com/compatibility/) — 135 articles
+- [Plugin Compatibility](https://wordpress-faq.com/compatibility/) — 136 articles
 - [WordPress Comparisons](https://wordpress-faq.com/comparison/) — 78 articles
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 30 articles
 - [WordPress Hosting](https://wordpress-faq.com/hosting/) — 52 articles
@@ -1016,6 +1016,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [WordPress Internal Linking Strategy and Tools](https://wordpress-faq.com/howto/wordpress-internal-linking-strategy/) — Automated internal linking tools like Link Whisper are highly effective, but manual content structure remains the gold standard for topical authority.
 - [WordPress Lazy Loading Images Guide](https://wordpress-faq.com/core/wordpress-lazy-loading-images/) — Native lazy loading is a safe, effective, and standard practice for improving website performance.
 - [WordPress Lazy Loading Images: Best Practices and Fixes](https://wordpress-faq.com/howto/wordpress-lazy-loading-images/) — Lazy loading significantly improves performance, but ensure your LCP image is excluded to avoid negative impacts on Core Web Vitals scores.
+- [WordPress Lazy Loading Images: Performance and SEO Guide](https://wordpress-faq.com/compatibility/wordpress-lazy-loading-images/) — Native lazy loading is recommended for most WordPress sites to improve Core Web Vitals and overall page speed performance.
 - [WordPress Local Development Setup Guide](https://wordpress-faq.com/howto/wordpress-local-development-setup/) — Community consensus favors lightweight tools like Laravel Valet or Bedrock over legacy stacks like MAMP or XAMPP for modern development workflows.
 - [WordPress Malware Removal Guide](https://wordpress-faq.com/howto/wordpress-malware-removal/) — Manual cleanup via file replacement and database sanitization is the most reliable method for removing WordPress malware infections.
 - [WordPress Malware Removal: Best Practices and Diagnosis](https://wordpress-faq.com/error/wordpress-malware-removal/) — The community consensus is to identify the specific entry point, such as an abandoned plugin or compromised API token, before attempting a full cleanup.
