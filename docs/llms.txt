@@ -8,12 +8,12 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 
 ## Sections
 
+- [WordPress Core & Server](https://wordpress-faq.com/core/) — 30 articles
 - [WordPress Hosting](https://wordpress-faq.com/hosting/) — 52 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 337 articles
 - [WordPress News](https://wordpress-faq.com/news/) — 282 articles
 - [WordPress Themes](https://wordpress-faq.com/theme/) — 12 articles
 - [WordPress Comparisons](https://wordpress-faq.com/comparison/) — 77 articles
-- [WordPress Core & Server](https://wordpress-faq.com/core/) — 29 articles
 - [Plugin Compatibility](https://wordpress-faq.com/compatibility/) — 135 articles
 - [WordPress Plugin & Tool Reviews](https://wordpress-faq.com/review/) — 64 articles
 - [WordPress Errors & Fixes](https://wordpress-faq.com/error/) — 67 articles
@@ -316,6 +316,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [Essential WordPress Plugins for Performance and Optimization](https://wordpress-faq.com/compatibility/essential-wordpress-performance-plugins/) — Community consensus suggests using Query Monitor for debugging and W3 Total Cache for performance optimization to resolve slow site load times.
 - [Essential WordPress Plugins for Performance and Security](https://wordpress-faq.com/compatibility/essential-wordpress-plugins-performance-security/) — Community consensus suggests that performance and security plugins are essential, but server-side optimization is more critical than plugin bloat.
 - [Essential WordPress Plugins for Performance and Security](https://wordpress-faq.com/howto/essential-wordpress-plugins-performance-security/) — Community consensus emphasizes that server-side caching and robust security monitoring are the most critical components for any WordPress site.
+- [Essential WordPress Plugins for Performance and SEO](https://wordpress-faq.com/core/essential-wordpress-plugins-guide/) — Community consensus suggests prioritizing Query Monitor and caching solutions to resolve performance bottlenecks and database inefficiencies.
 - [Essential WordPress Plugins for Performance and SEO](https://wordpress-faq.com/howto/essential-wordpress-plugins-guide/) — Community consensus suggests prioritizing caching plugins and query monitoring tools to resolve performance bottlenecks effectively.
 - [Fixing All in One SEO Fatal Errors in WordPress](https://wordpress-faq.com/error/all-in-one-seo-fatal-error/) — Fatal errors in All in One SEO are typically resolved by accessing site files via FTP, cPanel, or SSH to rename or remove the plugin directory.
 - [Fixing Astra Theme Fatal Errors in WordPress](https://wordpress-faq.com/error/astra-fatal-error/) — Fatal errors in Astra are typically caused by editing core theme files directly or plugin conflicts, which are resolved by using child themes.
