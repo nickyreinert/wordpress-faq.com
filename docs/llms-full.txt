@@ -16079,6 +16079,34 @@ Reddit Sources The Ultimate WordPress Pagespeed Guide (r/ProWordPress) Did I mes
 ---
 
 ---
+title: How to Speed Up WordPress: Performance Optimization Guide
+url: https://wordpress-faq.com/howto/speed-up-wordpress/
+date: 2026-12-19
+lastmod: 2026-12-19
+verdict: Community consensus suggests prioritizing backend process optimization and external worker services over excessive front-end tuning.
+confidence: medium
+sources: 8
+schema_type: HowTo
+tags: performance, speed, caching, hosting, database
+faq:
+  - q: How can I improve WordPress performance on shared hosting?
+    a: Focus on backend optimization, offload cron jobs to external workers, and ensure your database is not overloaded by plugin processes.
+  - q: Why is my WordPress site slow despite good Core Web Vitals?
+    a: If front-end metrics are passing, the slowness is likely caused by backend bottlenecks like PHP processes, database queries, or email queueing.
+  - q: Should I use static HTML to speed up WordPress?
+    a: Migrating to static HTML via services like Cloudflare can significantly improve speed, though it removes dynamic WordPress functionality.
+Community consensus suggests prioritizing backend process optimization and external worker services over excessive front-end tuning. Based on 8 community reports.
+Linked sources: 8.
+Known Issues Shared hosting email sending limits WP-Cron execution delays Database overhead from plugins Community Q&amp;A How can I improve WordPress performance on shared hosting?
+Focus on backend optimization, offload cron jobs to external workers, and ensure your database is not overloaded by plugin processes.
+Why is my WordPress site slow despite good Core Web Vitals?
+If front-end metrics are passing, the slowness is likely caused by backend bottlenecks like PHP processes, database queries, or email queueing.
+Should I use static HTML to speed up WordPress?
+Migrating to static HTML via services like Cloudflare can significantly improve speed, though it removes dynamic WordPress functionality.
+Reddit Sources My WordPress site was attacked by an actively exploited 0-day in a cookie consent plugin (10k+ installs) - full forensics, the one WAF rule that saved me, and how disclosure got it patched in 5 days (r/Wordpress) WordPress may be one of the hardest platforms for AI to replace. (r/Wordpress) Start Here: Essential Resources &amp; FAQs (r/Wordpress) Effective development workflow in the block editor era (r/Wordpress) ISO resources for scaling a website with 100k monthly visits (r/Wordpress) After 17 years on WordPress, we moved our business sites to static HTML on Cloudflare. Here&rsquo;s how it went. (r/Wordpress) [PROMO] I&rsquo;m looking for 13 people to try to test my WordPress plugin (free Pro keys) (r/Wordpress) Following up on my last post, here&rsquo;s where we landed (r/Wordpress)
+---
+
+---
 title: How to Speed Up Your WordPress Site
 url: https://wordpress-faq.com/howto/wordpress-speed-optimization/
 date: 2026-06-02
