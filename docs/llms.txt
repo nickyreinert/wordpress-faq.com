@@ -8,10 +8,10 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 
 ## Sections
 
+- [WordPress Hosting](https://wordpress-faq.com/hosting/) — 52 articles
 - [WordPress Comparisons](https://wordpress-faq.com/comparison/) — 77 articles
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 29 articles
 - [WordPress News](https://wordpress-faq.com/news/) — 282 articles
-- [WordPress Hosting](https://wordpress-faq.com/hosting/) — 51 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 336 articles
 - [Plugin Compatibility](https://wordpress-faq.com/compatibility/) — 135 articles
 - [WordPress Plugin & Tool Reviews](https://wordpress-faq.com/review/) — 64 articles
@@ -89,6 +89,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [Beaver Builder Not Working: Troubleshooting Guide](https://wordpress-faq.com/error/beaver-builder-troubleshooting/) — Most Beaver Builder issues are caused by plugin conflicts or outdated caching settings that require a standard troubleshooting process to resolve.
 - [Beaver Builder Review: Features and Performance Analysis](https://wordpress-faq.com/review/beaver-builder-review/) — Beaver Builder is highly regarded for its simplicity, stability, and superior control compared to other popular WordPress page builders.
 - [Beaver Builder WordPress Conflict Troubleshooting](https://wordpress-faq.com/compatibility/beaver-builder-conflict/) — Most Beaver Builder conflicts are resolved by checking for theme-specific CSS overrides or duplicating the affected page to reset module data.
+- [Best Cheap WordPress Hosting for Beginners](https://wordpress-faq.com/hosting/best-cheap-wordpress-hosting/) — Community consensus suggests avoiding affiliate-heavy recommendations and researching independent web hosting forums for unbiased provider feedback.
 - [Best Cheap WordPress Hosting for Beginners Guide](https://wordpress-faq.com/hosting/best-cheap-wordpress-hosting-beginners/) — Beginners should prioritize managed WordPress hosting providers that offer built-in caching and security features to ensure optimal site performance.
 - [Best Free WordPress Themes for 2025: Performance & SEO](https://wordpress-faq.com/theme/best-free-wordpress-themes-2025/) — Community consensus favors lightweight, block-based FSE themes over bloated legacy options for better performance and long-term site stability.
 - [Best Lightweight and Fast WordPress Themes](https://wordpress-faq.com/comparison/lightweight-fast-wordpress-themes/) — The community consensus identifies Astra, Blocksy, and GeneratePress as the most reliable and performant lightweight themes for WordPress users.
