@@ -14271,6 +14271,34 @@ Reddit Sources My WordPress site was hacked — found new admin user, removed it
 ---
 
 ---
+title: How to Sell Digital Products in WooCommerce
+url: https://wordpress-faq.com/howto/selling-digital-products-woocommerce/
+date: 2026-12-20
+lastmod: 2026-12-20
+verdict: Users should configure products as virtual and downloadable in WooCommerce settings to bypass shipping requirements for digital goods.
+confidence: medium
+sources: 5
+schema_type: HowTo
+tags: ecommerce, checkout, shipping, performance
+faq:
+  - q: How do I set up a digital product in WooCommerce?
+    a: In the product data section, check the 'Virtual' and 'Downloadable' boxes to ensure the system does not calculate shipping for the item.
+  - q: Why are shipping costs appearing for my digital products?
+    a: This usually happens if the product is not marked as 'Virtual'. Ensure you have configured your shipping zones to exclude virtual products.
+  - q: Can I sell physical and digital products together?
+    a: Yes, WooCommerce handles both. Use the 'Virtual' checkbox for digital items to prevent shipping calculations while keeping physical items active.
+Users should configure products as virtual and downloadable in WooCommerce settings to bypass shipping requirements for digital goods. Based on 5 community reports.
+Linked sources: 5.
+Known Issues Shipping rules applying to virtual products Missing billing addresses during express checkout Payment gateway verification requirements Community Q&amp;A How do I set up a digital product in WooCommerce?
+In the product data section, check the &lsquo;Virtual&rsquo; and &lsquo;Downloadable&rsquo; boxes to ensure the system does not calculate shipping for the item.
+Why are shipping costs appearing for my digital products?
+This usually happens if the product is not marked as &lsquo;Virtual&rsquo;. Ensure you have configured your shipping zones to exclude virtual products.
+Can I sell physical and digital products together?
+Yes, WooCommerce handles both. Use the &lsquo;Virtual&rsquo; checkbox for digital items to prevent shipping calculations while keeping physical items active.
+Reddit Sources A couple of months with headless Woo built by Claude - My observations (r/woocommerce) Selling both physical and digital products in woocommerce (r/woocommerce) Problems with woocommerce payment methods (r/woocommerce) How do I collect/report information for Australian GST with Woocommerce? (r/woocommerce) Built an AI that does everything WooCommerce expects you to figure out yourself. Products, copy, ads, operations. All of it. YC backed, beta open this week. (r/woocommerce)
+---
+
+---
 title: How to Sell Digital Products on WordPress
 url: https://wordpress-faq.com/howto/selling-digital-products-wordpress/
 date: 2026-06-03
