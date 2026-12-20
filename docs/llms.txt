@@ -9,11 +9,11 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 ## Sections
 
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 340 articles
+- [WordPress News](https://wordpress-faq.com/news/) — 282 articles
 - [Plugin Compatibility](https://wordpress-faq.com/compatibility/) — 136 articles
 - [WordPress Comparisons](https://wordpress-faq.com/comparison/) — 78 articles
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 30 articles
 - [WordPress Hosting](https://wordpress-faq.com/hosting/) — 52 articles
-- [WordPress News](https://wordpress-faq.com/news/) — 282 articles
 - [WordPress Plugin & Tool Reviews](https://wordpress-faq.com/review/) — 65 articles
 - [WordPress Themes](https://wordpress-faq.com/theme/) — 12 articles
 - [WordPress Errors & Fixes](https://wordpress-faq.com/error/) — 67 articles
