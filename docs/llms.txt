@@ -8,9 +8,9 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 
 ## Sections
 
+- [Plugin Compatibility](https://wordpress-faq.com/compatibility/) — 137 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 341 articles
 - [WordPress News](https://wordpress-faq.com/news/) — 282 articles
-- [Plugin Compatibility](https://wordpress-faq.com/compatibility/) — 136 articles
 - [WordPress Comparisons](https://wordpress-faq.com/comparison/) — 78 articles
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 30 articles
 - [WordPress Hosting](https://wordpress-faq.com/hosting/) — 52 articles
@@ -291,6 +291,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [Elementor and WP Mail SMTP Compatibility](https://wordpress-faq.com/compatibility/elementor-wp-mail-smtp/) — Elementor and WP Mail SMTP are fully compatible and function together without any reported technical conflicts in standard WordPress environments.
 - [Elementor and WP Rocket Compatibility Guide](https://wordpress-faq.com/compatibility/elementor-wp-rocket/) — Elementor and WP Rocket are highly compatible, but users must carefully configure file optimization settings to prevent layout and styling conflicts.
 - [Elementor and WP Super Cache Compatibility Guide](https://wordpress-faq.com/compatibility/elementor-wp-super-cache/) — Elementor and WP Super Cache are fully compatible, though users should exclude Elementor's query strings and avoid caching the active page builder interface.
+- [Elementor and WPBakery Compatibility Issues](https://wordpress-faq.com/compatibility/elementor-wpbakery-compatibility/) — Running two page builders simultaneously is not recommended as it frequently leads to plugin conflicts and database errors.
 - [Elementor and WPForms Compatibility Guide](https://wordpress-faq.com/compatibility/elementor-wpforms/) — Elementor and WPForms are fully compatible, with WPForms offering a dedicated Elementor widget and native email template customization.
 - [Elementor and WPML Compatibility Guide](https://wordpress-faq.com/compatibility/elementor-wpml/) — While Elementor and WPML are technically compatible, the combination is frequently cited as a major source of site bloat and performance degradation.
 - [Elementor and Yoast SEO Compatibility Guide](https://wordpress-faq.com/compatibility/elementor-yoast-seo/) — Elementor and Yoast SEO are fully compatible and integrate directly, though some users express concern over backend bloat and advertising.
