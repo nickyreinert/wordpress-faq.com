@@ -9,11 +9,11 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 ## Sections
 
 - [Plugin Compatibility](https://wordpress-faq.com/compatibility/) — 137 articles
+- [WordPress Core & Server](https://wordpress-faq.com/core/) — 31 articles
 - [WordPress Errors & Fixes](https://wordpress-faq.com/error/) — 69 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 344 articles
 - [WordPress News](https://wordpress-faq.com/news/) — 282 articles
 - [WordPress Comparisons](https://wordpress-faq.com/comparison/) — 78 articles
-- [WordPress Core & Server](https://wordpress-faq.com/core/) — 30 articles
 - [WordPress Hosting](https://wordpress-faq.com/hosting/) — 52 articles
 - [WordPress Plugin & Tool Reviews](https://wordpress-faq.com/review/) — 65 articles
 - [WordPress Themes](https://wordpress-faq.com/theme/) — 12 articles
@@ -1014,6 +1014,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [WordPress Freelance Business Tips and Pricing Strategies](https://wordpress-faq.com/howto/wordpress-freelance-business-tips/) — Community consensus suggests charging flat fees for projects while maintaining high hourly rates for maintenance to ensure professional credibility.
 - [WordPress Full Site Editing and Gutenberg Explained](https://wordpress-faq.com/core/gutenberg-wordpress-full-site-editing/) — The community remains divided on Gutenberg, with significant debate regarding its usability compared to established page builders like Elementor.
 - [WordPress Gutenberg and Core Update Features](https://wordpress-faq.com/core/gutenberg-core-update/) — Community consensus suggests enabling minor auto-updates for security while manually testing major core releases on complex sites to prevent conflicts.
+- [WordPress Gutenberg and Core Update Guide](https://wordpress-faq.com/core/gutenberg-wordpress-updates/) — Community consensus suggests enabling minor auto-updates while manually testing major WordPress core releases on staging sites to ensure stability.
 - [WordPress Gutenberg and Core Update Guide](https://wordpress-faq.com/version/gutenberg-wordpress-updates/) — Community consensus suggests testing major WordPress updates on staging environments before deploying to live sites to ensure full compatibility.
 - [WordPress Headless CMS Explained](https://wordpress-faq.com/core/wordpress-headless-cms/) — WordPress is a viable headless CMS option when paired with its REST API, though dedicated headless systems may offer more streamlined developer tools.
 - [WordPress Headless CMS Explained](https://wordpress-faq.com/howto/wordpress-headless-cms/) — WordPress can function as a powerful headless CMS using its REST API, though it may feel less specialized than dedicated headless platforms.
