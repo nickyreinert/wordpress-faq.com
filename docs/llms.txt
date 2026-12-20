@@ -8,7 +8,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 
 ## Sections
 
-- [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 340 articles
+- [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 341 articles
 - [WordPress News](https://wordpress-faq.com/news/) — 282 articles
 - [Plugin Compatibility](https://wordpress-faq.com/compatibility/) — 136 articles
 - [WordPress Comparisons](https://wordpress-faq.com/comparison/) — 78 articles
@@ -452,6 +452,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [How to Create a WordPress Staging Site](https://wordpress-faq.com/howto/wordpress-staging-site-creation/) — Creating a staging site is essential for testing plugin conflicts and configuration changes before pushing them to your live production environment.
 - [How to Create an Online Course in WordPress](https://wordpress-faq.com/howto/create-online-course-wordpress/) — Building a course site requires combining a robust LMS plugin with a membership or community platform for the best student experience.
 - [How to Create an XML Sitemap in WordPress](https://wordpress-faq.com/howto/create-xml-sitemap-wordpress/) — Using a dedicated SEO plugin is the most reliable and efficient way to manage and submit XML sitemaps for search engine indexing in WordPress.
+- [How to Create and Manage Menus in WordPress](https://wordpress-faq.com/howto/wordpress-menu-creation/) — WordPress provides a native menu management system that allows users to easily add pages, posts, and product categories to site navigation.
 - [How to Create and Manage Menus in WordPress](https://wordpress-faq.com/howto/create-wordpress-menu/) — WordPress menus are managed via the Appearance menu or the Full Site Editor, depending on your theme's compatibility and structure.
 - [How to Create Custom WordPress Templates](https://wordpress-faq.com/howto/create-custom-wordpress-template/) — Users should utilize the Appearance Editor to assign templates and ensure the Post Content block is included for dynamic page rendering.
 - [How to Create Custom WordPress Templates](https://wordpress-faq.com/howto/wordpress-custom-template-creation/) — Creating custom templates is best achieved by using modern block themes or dedicated page builder tools for maximum flexibility and ease of use.

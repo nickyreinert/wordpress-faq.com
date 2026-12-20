@@ -10736,6 +10736,30 @@ Reddit Sources Robots.txt allegedly blocks sitemap urls says Google&rsquo;s sear
 
 ---
 title: How to Create and Manage Menus in WordPress
+url: https://wordpress-faq.com/howto/wordpress-menu-creation/
+date: 2026-12-20
+lastmod: 2026-12-20
+verdict: WordPress provides a native menu management system that allows users to easily add pages, posts, and product categories to site navigation.
+confidence: high
+sources: 8
+schema_type: HowTo
+tags: ecommerce, widgets, gutenberg
+faq:
+  - q: How do I add WooCommerce product categories to my WordPress menu?
+    a: Go to Appearance > Menus, click 'Screen Options' at the top right, and check the box for 'Product Categories' to make them visible.
+  - q: Can I create custom menus without plugins?
+    a: Yes, WordPress has a built-in menu editor under Appearance > Menus that allows you to create and organize navigation structures natively.
+WordPress provides a native menu management system that allows users to easily add pages, posts, and product categories to site navigation. Based on 8 community reports.
+Linked sources: 8.
+Known Issues Product categories hidden by default in menu editor Screen options must be enabled to see WooCommerce items Community Q&amp;A How do I add WooCommerce product categories to my WordPress menu?
+Go to Appearance &gt; Menus, click &lsquo;Screen Options&rsquo; at the top right, and check the box for &lsquo;Product Categories&rsquo; to make them visible.
+Can I create custom menus without plugins?
+Yes, WordPress has a built-in menu editor under Appearance &gt; Menus that allows you to create and organize navigation structures natively.
+Reddit Sources WooCommerce Quick Set-Up | 46+ Essential Checklist (Own Workflow) (r/woocommerce) Building an Online Ordering Site for Takeout &amp; Delivery (WooCommerce) – Looking for Best Practices (r/woocommerce) WooCommerce Products always saving as Simple Product (can’t change product type) (r/woocommerce) Need your advice: which is the best products setup for 1 online, 1 printed and 1 bundle? (r/woocommerce) &ldquo;Error processing checkout. Please try again&rdquo; HELP! (r/woocommerce) Making menus link to categories (r/woocommerce) Brands: I feel like I&rsquo;m doing a lot of double work, just to get what I&rsquo;m trying to achieve. Any good ideas? (r/woocommerce) How to add custom menu to shop page? (r/woocommerce)
+---
+
+---
+title: How to Create and Manage Menus in WordPress
 url: https://wordpress-faq.com/howto/create-wordpress-menu/
 date: 2026-06-02
 lastmod: 2026-06-02
