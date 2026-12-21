@@ -9,7 +9,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 ## Sections
 
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 31 articles
-- [WordPress News](https://wordpress-faq.com/news/) — 283 articles
+- [WordPress News](https://wordpress-faq.com/news/) — 284 articles
 - [Plugin Compatibility](https://wordpress-faq.com/compatibility/) — 137 articles
 - [WordPress Errors & Fixes](https://wordpress-faq.com/error/) — 69 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 344 articles
@@ -750,6 +750,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [Ninja Forms 3.16.1 Released](https://wordpress-faq.com/news/ninja-forms-3-16-1-released/) — <no value>
 - [Ninja Forms 3.16.2 Released](https://wordpress-faq.com/news/ninja-forms-3-16-2-released/) — <no value>
 - [Ninja Forms 3.16.3 Released](https://wordpress-faq.com/news/ninja-forms-3-16-3-released/) — <no value>
+- [Ninja Forms 3.16.4 Released](https://wordpress-faq.com/news/ninja-forms-3-16-4-released/) — <no value>
 - [Ninja Forms Review: Features and Common Conflicts](https://wordpress-faq.com/review/ninja-forms-review/) — Ninja Forms is a capable builder, but users frequently report CSS conflicts with themes and limitations when calculating totals for payment gateways.
 - [Ninja Forms vs WPForms: Form Builder Comparison](https://wordpress-faq.com/comparison/ninja-forms-wpforms/) — Community consensus suggests that while Ninja Forms is powerful, it often suffers from CSS conflicts and complex payment field configurations compared to rivals.
 - [Optimizing Advanced Custom Fields for WordPress Performance](https://wordpress-faq.com/howto/advanced-custom-fields-optimization/) — Community consensus suggests offloading complex queries to Elasticsearch and minimizing field bloat to maintain high site performance.

@@ -18543,6 +18543,25 @@ let a form be submitted again after a form-level message, such as a cancelled pa
 ---
 
 ---
+title: Ninja Forms 3.16.4 Released
+url: https://wordpress-faq.com/news/ninja-forms-3-16-4-released/
+date: 2026-12-21
+lastmod: 2026-12-21
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, ninja-forms, release, changelog, news
+What&rsquo;s new in Ninja Forms 3.16.4 Released: (21 December 2026)
+Active installations: 500,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog show WordPress and other plugins’ admin notices on the Ninja Forms Dashboard keep every field’s value available when an Email action is resent from the Submissions page keep a form’s public link working after the form is saved in the builder, when the link was created through the Abilities API export submissions that contain stored object values without a “No such class” error load every Submissions Table block when one page shows tables for different forms wrap long single-word option labels in multi-column lists instead of overlapping the next option keep side-by-side boxes separate after editing in the rich text editor’s visual view leave hand-coded HTML with an ordered list unchanged when a rich text setting is opened in source view stop a server error on the Submissions page when the date filter holds an invalid date show the right Paragraph Text answer when moving between submissions hide Microsoft Word formatting code, including nested conditional comments, pasted into a Success Message keep every field’s settings when a form is imported, even when background processing is blocked Previous releases 3.16.3 — (14 December 2026)
+enforce word and character limits on Paragraph fields that use the rich text editor enforce word limits when text is pasted into a field put typed characters in the first open slot of a phone, date or custom input mask, and refuse a half-filled mask when the form is submitted show the right live total for calculations that use sqrt(), abs() or scientific notation such as 1.5e3 save the same calculation total the visitor sees when a bracket or function comes directly before another value 3.16.2 — (23 November 2026)
+send events from the Google Analytics 4 action again, for both its GA4 and Tag Manager methods save the correct result for a calculation that uses another calculation listed below it use a Hidden field’s saved value in calculations and payment totals, unless a Conditional Logic rule sets it count submissions the same way in calculations as in emails, including the submission being made and leaving out trashed submissions number uploaded files with the entry’s own number when {submission:sequence} is used in the file name Source Ninja Forms on WordPress.org
+---
+
+---
 title: Ninja Forms Review: Features and Common Conflicts
 url: https://wordpress-faq.com/review/ninja-forms-review/
 date: 2026-07-23
@@ -25019,7 +25038,7 @@ sources: 1
 schema_type: CollectionPage
 tags: wordpress, plugins, themes, updates, news
 Latest versions of popular WordPress plugins and themes Version data pulled directly from the WordPress.org API on 2026-12-21.
-Plugin / theme Version Released Type Elementor Agent Ready Website Builder 4.4.4 2026-12-21 plugin Blocksy 2.1.66 2026-12-18 theme WooCommerce 11.4.1 2026-12-17 plugin All in One SEO 5.0.7 2026-12-17 plugin Kadence Security 10.0.10 2026-12-17 plugin SureCart 5.0.1 2026-12-17 plugin MC4WP 4.15.1 2026-12-16 plugin Astra 4.14.5 2026-12-16 theme Fluent Forms 7.0.1 2026-12-15 plugin Yoast SEO 29.1 2026-12-14 plugin Rank Math SEO 1.0.285 2026-12-14 plugin Advanced Custom Fields (ACF®) 6.8.13.1 2026-12-14 plugin Ninja Forms 3.16.3 2026-12-14 plugin LiteSpeed Cache 7.9.5 2026-12-10 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin Wordfence Security 9.2.1 2026-12-09 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme Sucuri Security 2.8.2 2026-12-03 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin Contact Form 7 6.2.6 2026-11-23 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
+Plugin / theme Version Released Type Elementor Agent Ready Website Builder 4.4.4 2026-12-21 plugin Ninja Forms 3.16.4 2026-12-21 plugin Blocksy 2.1.66 2026-12-18 theme WooCommerce 11.4.1 2026-12-17 plugin All in One SEO 5.0.7 2026-12-17 plugin Kadence Security 10.0.10 2026-12-17 plugin SureCart 5.0.1 2026-12-17 plugin MC4WP 4.15.1 2026-12-16 plugin Astra 4.14.5 2026-12-16 theme Fluent Forms 7.0.1 2026-12-15 plugin Yoast SEO 29.1 2026-12-14 plugin Rank Math SEO 1.0.285 2026-12-14 plugin Advanced Custom Fields (ACF®) 6.8.13.1 2026-12-14 plugin LiteSpeed Cache 7.9.5 2026-12-10 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin Wordfence Security 9.2.1 2026-12-09 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme Sucuri Security 2.8.2 2026-12-03 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin Contact Form 7 6.2.6 2026-11-23 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
 ---
 
 ---
