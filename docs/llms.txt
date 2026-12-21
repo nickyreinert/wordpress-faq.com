@@ -9,7 +9,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 ## Sections
 
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 31 articles
-- [WordPress News](https://wordpress-faq.com/news/) — 282 articles
+- [WordPress News](https://wordpress-faq.com/news/) — 283 articles
 - [Plugin Compatibility](https://wordpress-faq.com/compatibility/) — 137 articles
 - [WordPress Errors & Fixes](https://wordpress-faq.com/error/) — 69 articles
 - [WordPress How-To Guides](https://wordpress-faq.com/howto/) — 344 articles
@@ -254,6 +254,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [Elementor Agent Ready Website Builder 4.4.1 Released](https://wordpress-faq.com/news/elementor-4-4-1-released/) — <no value>
 - [Elementor Agent Ready Website Builder 4.4.2 Released](https://wordpress-faq.com/news/elementor-4-4-2-released/) — <no value>
 - [Elementor Agent Ready Website Builder 4.4.3 Released](https://wordpress-faq.com/news/elementor-4-4-3-released/) — <no value>
+- [Elementor Agent Ready Website Builder 4.4.4 Released](https://wordpress-faq.com/news/elementor-4-4-4-released/) — <no value>
 - [Elementor and All in One SEO Compatibility Guide](https://wordpress-faq.com/compatibility/all-in-one-seo-elementor/) — Elementor and All in One SEO (AIOSEO) are fully compatible, allowing users to optimize SEO settings directly within the Elementor editor interface.
 - [Elementor and All-in-One WP Migration Compatibility](https://wordpress-faq.com/compatibility/all-in-one-wp-migration-elementor/) — Elementor and All-in-One WP Migration are generally compatible, provided that site security and file integrity are maintained during the transfer.
 - [Elementor and Autoptimize Compatibility Guide](https://wordpress-faq.com/compatibility/autoptimize-elementor/) — Elementor and Autoptimize are compatible, but users must exclude Elementor's scripts and jQuery from optimization to prevent the editor and layout from breaking.

@@ -5635,6 +5635,25 @@ Tweak: Updated WordPress compatibility to version 7.2 Fix: Improved code securit
 ---
 
 ---
+title: Elementor Agent Ready Website Builder 4.4.4 Released
+url: https://wordpress-faq.com/news/elementor-4-4-4-released/
+date: 2026-12-21
+lastmod: 2026-12-21
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, elementor, release, changelog, news
+What&rsquo;s new in Elementor Agent Ready Website Builder 4.4.4 Released: 2026-12-21
+Active installations: 10,000,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog Fix: Improved code security enforcement across permissions and data handling Fix: Atomic Images may generate duplicate or invalid HTML IDs (#38170) Fix: Optimized Image Loading may not correctly apply lazy loading and image priority on WordPress 6.9 and later Fix: Theme Builder may not close when clicking the X button or pressing Esc Previous releases 4.4.3 — 2026-12-08
+Fix: Pages marked as noindex in SEOPress may still be accessible through Agent Ready (#38259) Fix: Agent Ready bot access settings may not correctly apply crawler restrictions in robots.txt (#38262) Fix: Agent Ready Markdown content may be cached and displayed to regular website visitors (#38284) Fix: Elementor menu styles may unintentionally affect other WordPress Admin menu items Fix: Elementor top bar may display English text instead of the selected language in some locales 4.4.2 — 2026-11-24
+Fix: Cached Markdown content may appear instead of the website’s regular pages when Generate website markdown is activated (#37853) Fix: Logged-in users may be unexpectedly redirected to the login page after content changes when Agent Ready is enabled (#38189) Fix: SVG Icon Library picker closes when searching for a different icon in grid view Source Elementor Agent Ready Website Builder on WordPress.org
+---
+
+---
 title: Elementor and All in One SEO Compatibility Guide
 url: https://wordpress-faq.com/compatibility/all-in-one-seo-elementor/
 date: 2026-05-28
@@ -25000,7 +25019,7 @@ sources: 1
 schema_type: CollectionPage
 tags: wordpress, plugins, themes, updates, news
 Latest versions of popular WordPress plugins and themes Version data pulled directly from the WordPress.org API on 2026-12-21.
-Plugin / theme Version Released Type Blocksy 2.1.66 2026-12-18 theme WooCommerce 11.4.1 2026-12-17 plugin All in One SEO 5.0.7 2026-12-17 plugin Kadence Security 10.0.10 2026-12-17 plugin SureCart 5.0.1 2026-12-17 plugin MC4WP 4.15.1 2026-12-16 plugin Astra 4.14.5 2026-12-16 theme Fluent Forms 7.0.1 2026-12-15 plugin Yoast SEO 29.1 2026-12-14 plugin Rank Math SEO 1.0.285 2026-12-14 plugin Advanced Custom Fields (ACF®) 6.8.13.1 2026-12-14 plugin Ninja Forms 3.16.3 2026-12-14 plugin LiteSpeed Cache 7.9.5 2026-12-10 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin Wordfence Security 9.2.1 2026-12-09 plugin Elementor Agent Ready Website Builder 4.4.3 2026-12-08 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme Sucuri Security 2.8.2 2026-12-03 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin Contact Form 7 6.2.6 2026-11-23 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
+Plugin / theme Version Released Type Elementor Agent Ready Website Builder 4.4.4 2026-12-21 plugin Blocksy 2.1.66 2026-12-18 theme WooCommerce 11.4.1 2026-12-17 plugin All in One SEO 5.0.7 2026-12-17 plugin Kadence Security 10.0.10 2026-12-17 plugin SureCart 5.0.1 2026-12-17 plugin MC4WP 4.15.1 2026-12-16 plugin Astra 4.14.5 2026-12-16 theme Fluent Forms 7.0.1 2026-12-15 plugin Yoast SEO 29.1 2026-12-14 plugin Rank Math SEO 1.0.285 2026-12-14 plugin Advanced Custom Fields (ACF®) 6.8.13.1 2026-12-14 plugin Ninja Forms 3.16.3 2026-12-14 plugin LiteSpeed Cache 7.9.5 2026-12-10 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin Wordfence Security 9.2.1 2026-12-09 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme Sucuri Security 2.8.2 2026-12-03 plugin Tutor LMS 4.2.4 2026-12-01 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin Contact Form 7 6.2.6 2026-11-23 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
 ---
 
 ---
