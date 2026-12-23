@@ -8,7 +8,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 
 ## Sections
 
-- [WordPress News](https://wordpress-faq.com/news/) — 285 articles
+- [WordPress News](https://wordpress-faq.com/news/) — 286 articles
 - [WordPress Core & Server](https://wordpress-faq.com/core/) — 31 articles
 - [Plugin Compatibility](https://wordpress-faq.com/compatibility/) — 137 articles
 - [WordPress Errors & Fixes](https://wordpress-faq.com/error/) — 69 articles
@@ -841,6 +841,7 @@ This site aggregates community knowledge about WordPress. Answers reflect real-w
 - [SureCart 4.9.6 Released](https://wordpress-faq.com/news/surecart-4-9-6-released/) — <no value>
 - [SureCart 5.0.0 Released](https://wordpress-faq.com/news/surecart-5-0-0-released/) — <no value>
 - [SureCart 5.0.1 Released](https://wordpress-faq.com/news/surecart-5-0-1-released/) — <no value>
+- [SureCart 5.0.2 Released](https://wordpress-faq.com/news/surecart-5-0-2-released/) — <no value>
 - [SureCart and WooCommerce Compatibility Guide](https://wordpress-faq.com/compatibility/surecart-woocommerce-compatibility/) — Running SureCart and WooCommerce in parallel is not recommended due to significant shop page and theme conflicts.
 - [The First AI Leaders Graduates](https://wordpress-faq.com/news/the-first-ai-leaders-graduates/) — <no value>
 - [The WordPress Ski Club Collection Is Now Available](https://wordpress-faq.com/news/the-wordpress-ski-club-collection-is-now-available/) — <no value>

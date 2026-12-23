@@ -20496,6 +20496,25 @@ Fix: Strengthened security of the customer dashboard. Fix: Strengthened security
 ---
 
 ---
+title: SureCart 5.0.2 Released
+url: https://wordpress-faq.com/news/surecart-5-0-2-released/
+date: 2026-12-22
+lastmod: 2026-12-23
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, surecart, release, changelog, news
+What&rsquo;s new in SureCart 5.0.2 Released: December 22nd, 2026
+Active installations: 70,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog Fix: Dragging a price to reorder it saved the wrong order when the product had archived prices. Fix: Typing in the product list search could send many requests at once and slow down the store. Fix: Stripe.js loaded on the checkout page even when Stripe was not enabled. Fix: On sites with a persistent object cache, the product sync could keep restarting after updating to 5.0 and slow down the site. Fix: The checkout Purchase button did nothing when the form shortcode was in a Shortcode block and another plugin added attributes to its paragraph. Fix: Strengthened security of account creation for guest checkouts. Fix: Strengthened security of guest access to checkouts, line items and payment intents. Previous releases 5.0.1 — December 17th, 2026
+Fix: Links on the classic customer dashboard, such as orders, plans, invoices, downloads, licenses and payment methods, showed a critical error after updating to 5.0.0. Fix: The checkout Purchase button did nothing when the form shortcode was in a Paragraph block on WordPress 7.0 or later. Fix: Strengthened security of product list links (props to AndrewN from Patchstack). 5.0.0 — December 17th, 2026
+New: AI Content Builder lets your AI assistant design shop, collection and product pages, the header, footer and cart drawer, instant checkout, the checkout and customer dashboard pages, and your own pages, using your real products and SureCart blocks. New: Edit with AI in the admin bar lets you change wording and store element settings directly on the page, and leave notes your AI assistant can apply with one copied prompt. New: Customizable Customer Dashboard. Design every dashboard screen (overview, orders, plans, downloads, licenses, billing, payment methods and account) with blocks in the Site Editor. Preview it from the admin bar, only you see the preview, then turn it on for customers when you’re ready. New: 20+ customer dashboard blocks, including Customer List, Customer Field, Customer Action, Cancel Plan, Plan Switcher, Add Payment Method, Billing Details, Account and Password forms, Login, Navigation and Breadcrumbs. New: Install SureCart in Claude Desktop as a one-click extension from Settings → AI Assistants. Source SureCart on WordPress.org
+---
+
+---
 title: SureCart and WooCommerce Compatibility Guide
 url: https://wordpress-faq.com/compatibility/surecart-woocommerce-compatibility/
 date: 2026-06-05
@@ -25049,15 +25068,15 @@ Reddit Sources A checklist I use before launching any new WordPress site (r/Word
 ---
 title: WordPress Plugin & Theme Updates
 url: https://wordpress-faq.com/news/wordpress-plugin-theme-updates/
-date: 2026-12-22
-lastmod: 2026-12-22
+date: 2026-12-23
+lastmod: 2026-12-23
 verdict: <no value>
 confidence: high
 sources: 1
 schema_type: CollectionPage
 tags: wordpress, plugins, themes, updates, news
-Latest versions of popular WordPress plugins and themes Version data pulled directly from the WordPress.org API on 2026-12-22.
-Plugin / theme Version Released Type Tutor LMS 4.2.5 2026-12-22 plugin Elementor Agent Ready Website Builder 4.4.4 2026-12-21 plugin Ninja Forms 3.16.4 2026-12-21 plugin Blocksy 2.1.66 2026-12-18 theme WooCommerce 11.4.1 2026-12-17 plugin All in One SEO 5.0.7 2026-12-17 plugin Kadence Security 10.0.10 2026-12-17 plugin SureCart 5.0.1 2026-12-17 plugin MC4WP 4.15.1 2026-12-16 plugin Astra 4.14.5 2026-12-16 theme Fluent Forms 7.0.1 2026-12-15 plugin Yoast SEO 29.1 2026-12-14 plugin Rank Math SEO 1.0.285 2026-12-14 plugin Advanced Custom Fields (ACF®) 6.8.13.1 2026-12-14 plugin LiteSpeed Cache 7.9.5 2026-12-10 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin Wordfence Security 9.2.1 2026-12-09 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme Sucuri Security 2.8.2 2026-12-03 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin Contact Form 7 6.2.6 2026-11-23 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
+Latest versions of popular WordPress plugins and themes Version data pulled directly from the WordPress.org API on 2026-12-23.
+Plugin / theme Version Released Type Tutor LMS 4.2.5 2026-12-22 plugin SureCart 5.0.2 2026-12-22 plugin Elementor Agent Ready Website Builder 4.4.4 2026-12-21 plugin Ninja Forms 3.16.4 2026-12-21 plugin Blocksy 2.1.66 2026-12-18 theme WooCommerce 11.4.1 2026-12-17 plugin All in One SEO 5.0.7 2026-12-17 plugin Kadence Security 10.0.10 2026-12-17 plugin MC4WP 4.15.1 2026-12-16 plugin Astra 4.14.5 2026-12-16 theme Fluent Forms 7.0.1 2026-12-15 plugin Yoast SEO 29.1 2026-12-14 plugin Rank Math SEO 1.0.285 2026-12-14 plugin Advanced Custom Fields (ACF®) 6.8.13.1 2026-12-14 plugin LiteSpeed Cache 7.9.5 2026-12-10 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin Wordfence Security 9.2.1 2026-12-09 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme Sucuri Security 2.8.2 2026-12-03 plugin All-in-One WP Migration and Backup 7.114 2026-11-26 plugin W3 Total Cache 2.11.1 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin Contact Form 7 6.2.6 2026-11-23 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin Hello Elementor 3.5.2 2026-11-03 theme Easy Digital Downloads 3.7.3 2026-11-02 plugin GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
 ---
 
 ---
