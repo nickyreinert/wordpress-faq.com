@@ -3462,6 +3462,25 @@ See: https://codex.buddypress.org/releases/version-14-5-4/ Source BuddyPress on 
 ---
 
 ---
+title: BuddyPress 14.5.8 Released
+url: https://wordpress-faq.com/news/buddypress-14-5-8-released/
+date: 2026-12-24
+lastmod: 2026-12-24
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, buddypress, release, changelog, news
+What&rsquo;s new in BuddyPress 14.5.8 Released: 2026-12-24
+Active installations: 80,000
+Tested up to WordPress 7.1.5
+Requires PHP 5.6
+Changelog See: https://codex.buddypress.org/releases/version-14-5-8/ Previous releases 14.5.7
+See: https://codex.buddypress.org/releases/version-14-5-7/ 14.5.6
+See: https://codex.buddypress.org/releases/version-14-5-6/ Source BuddyPress on WordPress.org
+---
+
+---
 title: BuddyPress Review: Community Features and Alternatives
 url: https://wordpress-faq.com/review/buddypress-review/
 date: 2026-06-07
@@ -3895,6 +3914,25 @@ Requires PHP 8.3
 Changelog Release announcement Previous releases 6.2.5
 Release announcement 6.2.4.1
 FormDataTree-PHP: Upgraded to 2.0.10. Source Contact Form 7 on WordPress.org
+---
+
+---
+title: Contact Form 7 6.2.7 Released
+url: https://wordpress-faq.com/news/contact-form-7-6-2-7-released/
+date: 2026-12-27
+lastmod: 2026-12-27
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, contact-form-7, release, changelog, news
+What&rsquo;s new in Contact Form 7 6.2.7 Released: 2026-12-27
+Active installations: 10,000,000
+Tested up to WordPress 7.2
+Requires PHP 8.3
+Changelog Release announcement Previous releases 6.2.6
+Release announcement 6.2.5
+Release announcement Source Contact Form 7 on WordPress.org
 ---
 
 ---
@@ -5438,6 +5476,25 @@ Security: Fixed a missing authorization check when sending a test Email Summary.
 ---
 
 ---
+title: Easy Digital Downloads 3.7.4 Released
+url: https://wordpress-faq.com/news/easy-digital-downloads-3-7-4-released/
+date: 2026-12-28
+lastmod: 2026-12-28
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, easy-digital-downloads, release, changelog, news
+What&rsquo;s new in Easy Digital Downloads 3.7.4 Released: 2026-12-28
+Active installations: 30,000
+Tested up to WordPress 7.2
+Requires PHP 8.0
+Changelog NEW: Emails – Added an Order On Hold email that tells the store when an order is put on hold or disputed, and why. NEW: Invoices – PDF invoices can now be attached to purchase receipt emails, and Download PDF and bulk downloads are now generated on the server. Security: Strengthened CAPTCHA verification on checkout, including PayPal card payments, and on the registration and lost password forms. Security: Stripe payment completion now checks the order’s current status first. Security: Improved validation of PayPal checkout payments, including card field and Fastlane payments. Security: Added stricter validation of request actions sent to the store. Security: Improved permission checks for product file attachments. Security: Strengthened amount verification for PayPal Standard payments and refunds. Security: Payment gateway purchase processing now verifies the checkout request. Security: Tightened file access checks for bundled products. Security: Improved verification of Stripe payments before an order is completed. Security: Strengthened validation of the Stripe payment mode used by checkout requests. Previous releases 3.7.3.1
+Security: Improved validation of session data and password reset requests. 3.7.3
+NEW: Customers – The customer screen now shows the date and IP address of the customer’s last login, and both are included in personal data exports. Security: Strengthened account verification when completing a PayPal order. Blocks: The Downloads block now validates its featured styling values in the editor, as the front end already did. Blocks: A malformed block editor preview parameter no longer causes a fatal error. Checkout: Personal Info fields on the block checkout no longer disappear when a page builder renders the page’s blocks more than once. Source Easy Digital Downloads on WordPress.org
+---
+
+---
 title: Easy Digital Downloads and Elementor Compatibility Guide
 url: https://wordpress-faq.com/compatibility/easy-digital-downloads-elementor/
 date: 2026-05-28
@@ -5689,6 +5746,44 @@ Requires PHP 7.4
 Changelog Fix: Improved code security enforcement across permissions and data handling Fix: Atomic Images may generate duplicate or invalid HTML IDs (#38170) Fix: Optimized Image Loading may not correctly apply lazy loading and image priority on WordPress 6.9 and later Fix: Theme Builder may not close when clicking the X button or pressing Esc Previous releases 4.4.3 — 2026-12-08
 Fix: Pages marked as noindex in SEOPress may still be accessible through Agent Ready (#38259) Fix: Agent Ready bot access settings may not correctly apply crawler restrictions in robots.txt (#38262) Fix: Agent Ready Markdown content may be cached and displayed to regular website visitors (#38284) Fix: Elementor menu styles may unintentionally affect other WordPress Admin menu items Fix: Elementor top bar may display English text instead of the selected language in some locales 4.4.2 — 2026-11-24
 Fix: Cached Markdown content may appear instead of the website’s regular pages when Generate website markdown is activated (#37853) Fix: Logged-in users may be unexpectedly redirected to the login page after content changes when Agent Ready is enabled (#38189) Fix: SVG Icon Library picker closes when searching for a different icon in grid view Source Elementor Agent Ready Website Builder on WordPress.org
+---
+
+---
+title: Elementor Agent Ready Website Builder 4.4.5 Released
+url: https://wordpress-faq.com/news/elementor-4-4-5-released/
+date: 2026-12-29
+lastmod: 2026-12-29
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, elementor, release, changelog, news
+What&rsquo;s new in Elementor Agent Ready Website Builder 4.4.5 Released: 2026-12-29
+Active installations: 10,000,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog Tweak: Added the variable type to the variable popover header Fix: Improved code security enforcement across attributes and input handling [IN PROGRESS] Fix: Standalone WordPress MCP Adapter may fail to load when Elementor MCP is disabled (#37547) Fix: Pro license information may not be preserved during migration to Elementor One Previous releases 4.4.4 — 2026-12-21
+Fix: Improved code security enforcement across permissions and data handling Fix: Atomic Images may generate duplicate or invalid HTML IDs (#38170) Fix: Optimized Image Loading may not correctly apply lazy loading and image priority on WordPress 6.9 and later Fix: Theme Builder may not close when clicking the X button or pressing Esc 4.4.3 — 2026-12-08
+Fix: Pages marked as noindex in SEOPress may still be accessible through Agent Ready (#38259) Fix: Agent Ready bot access settings may not correctly apply crawler restrictions in robots.txt (#38262) Fix: Agent Ready Markdown content may be cached and displayed to regular website visitors (#38284) Fix: Elementor menu styles may unintentionally affect other WordPress Admin menu items Fix: Elementor top bar may display English text instead of the selected language in some locales Source Elementor Agent Ready Website Builder on WordPress.org
+---
+
+---
+title: Elementor Agent Ready Website Builder 4.4.6 Released
+url: https://wordpress-faq.com/news/elementor-4-4-6-released/
+date: 2026-12-30
+lastmod: 2026-12-30
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, elementor, release, changelog, news
+What&rsquo;s new in Elementor Agent Ready Website Builder 4.4.6 Released: 2026-12-30
+Active installations: 10,000,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog Tweak: Improved compatibility with the WordPress MCP Adapter Previous releases 4.4.5 — 2026-12-29
+Tweak: Added the variable type to the variable popover header Fix: Improved code security enforcement across attributes and input handling [IN PROGRESS] Fix: Standalone WordPress MCP Adapter may fail to load when Elementor MCP is disabled (#37547) Fix: Pro license information may not be preserved during migration to Elementor One 4.4.4 — 2026-12-21
+Fix: Improved code security enforcement across permissions and data handling Fix: Atomic Images may generate duplicate or invalid HTML IDs (#38170) Fix: Optimized Image Loading may not correctly apply lazy loading and image priority on WordPress 6.9 and later Fix: Theme Builder may not close when clicking the X button or pressing Esc Source Elementor Agent Ready Website Builder on WordPress.org
 ---
 
 ---
@@ -18004,6 +18099,25 @@ Object Cache Fixed repeated database queries when Memcached rejects oversized al
 ---
 
 ---
+title: LiteSpeed Cache 7.9.6 Released
+url: https://wordpress-faq.com/news/litespeed-cache-7-9-6-released/
+date: 2026-12-28
+lastmod: 2026-12-28
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, litespeed-cache, release, changelog, news
+What&rsquo;s new in LiteSpeed Cache 7.9.6 Released: Dec 28 2026
+Active installations: 7,000,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog Media Lazy Load now uses native browser lazy loading; the JS library is removed. Cache Temporary redirects (302, 303, 307) are cached only when a TTL is set for that status code. (PR#1129) Cache Mobile pages are cached only when wp_is_mobile() agrees with the mobile vary. (PR#1110) Cache The multisite activation page and password reset cookie requests are no longer cached. (xpnt) Cache Drop Query String: requests with over 100 &amp; in the query string are no longer cached. (xpnt) Cache Block themes: a commenter’s details are no longer stored in the public cache. (GoldenSW #1085) ESI Fixed ESI blocks not loading on block themes. (PR#1132) ESI Fixed the admin bar Edit link on URLs with a query string. (PR#1113) ESI The [esi] shortcode no longer passes is_json to the ESI block. (AndrewN) Object Cache New opt-in igbinary serialization via LSOC_IGBINARY. (GoldenSW PR#1136) Object Cache Shorter cache keys; update Redis ACL rules written for the old prefix. (GoldenSW PR#1137) Object Cache Fixed repeated database queries on unreadable entries. (GoldenSW PR#1135) Previous releases 7.9.5 — Dec 10 2026
+🌱FPO (Beta) Full Page Optimization to maximize the page score. Cloud Queue services now pause instead of dropping unsent items while an earlier request is unfinished. Cloud Queue services send all due pages per cron run, and keep a page QUIC.cloud refused for rate limiting. Page Optimize Fixed a duplicate key database error on long URLs. (oblivyoung) Page Optimize Fixed images not loading on pages with a self-closing style tag in an inline SVG. (ww1way) 7.9.4 — Nov 24 2026
+Object Cache Flush once after the backend was unreachable. (PR#1069) GUI Fixed a dark mode flash on load. (RyansGit PR#983) Optimize litespeed_comment now also hides the HTML Minify comment. (Tobolo #1093 PR#1094) 3rd Kadence Blocks: saving a part purges related pages again. (Tobolo #1090 PR#1091) Htaccess Deactivation now removes the LiteSpeed blocks with their markers. (PR#1068) Source LiteSpeed Cache on WordPress.org
+---
+
+---
 title: LiteSpeed Cache 8.0 Released
 url: https://wordpress-faq.com/news/litespeed-cache-8-0-released/
 date: 2026-08-05
@@ -20550,6 +20664,25 @@ Requires PHP 7.4
 Changelog Fix: Dragging a price to reorder it saved the wrong order when the product had archived prices. Fix: Typing in the product list search could send many requests at once and slow down the store. Fix: Stripe.js loaded on the checkout page even when Stripe was not enabled. Fix: On sites with a persistent object cache, the product sync could keep restarting after updating to 5.0 and slow down the site. Fix: The checkout Purchase button did nothing when the form shortcode was in a Shortcode block and another plugin added attributes to its paragraph. Fix: Strengthened security of account creation for guest checkouts. Fix: Strengthened security of guest access to checkouts, line items and payment intents. Previous releases 5.0.1 — December 17th, 2026
 Fix: Links on the classic customer dashboard, such as orders, plans, invoices, downloads, licenses and payment methods, showed a critical error after updating to 5.0.0. Fix: The checkout Purchase button did nothing when the form shortcode was in a Paragraph block on WordPress 7.0 or later. Fix: Strengthened security of product list links (props to AndrewN from Patchstack). 5.0.0 — December 17th, 2026
 New: AI Content Builder lets your AI assistant design shop, collection and product pages, the header, footer and cart drawer, instant checkout, the checkout and customer dashboard pages, and your own pages, using your real products and SureCart blocks. New: Edit with AI in the admin bar lets you change wording and store element settings directly on the page, and leave notes your AI assistant can apply with one copied prompt. New: Customizable Customer Dashboard. Design every dashboard screen (overview, orders, plans, downloads, licenses, billing, payment methods and account) with blocks in the Site Editor. Preview it from the admin bar, only you see the preview, then turn it on for customers when you’re ready. New: 20+ customer dashboard blocks, including Customer List, Customer Field, Customer Action, Cancel Plan, Plan Switcher, Add Payment Method, Billing Details, Account and Password forms, Login, Navigation and Breadcrumbs. New: Install SureCart in Claude Desktop as a one-click extension from Settings → AI Assistants. Source SureCart on WordPress.org
+---
+
+---
+title: SureCart 5.0.3 Released
+url: https://wordpress-faq.com/news/surecart-5-0-3-released/
+date: 2026-12-28
+lastmod: 2026-12-28
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, surecart, release, changelog, news
+What&rsquo;s new in SureCart 5.0.3 Released: December 28th, 2026
+Active installations: 70,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog Fix: The order bump description did not show on Instant Checkout. Fix: On sites in a language other than English, storefront pages loaded every SureCart translation, including admin ones, which made the pages larger and slower. Fix: The shipping status dropdown on a fulfillment listed statuses that only apply to shipping labels, and “Shipped” was cut off at the bottom of the list. Fix: Strengthened security of guest updates to finished checkouts. Fix: Strengthened security of customer media links and the classic customer dashboard (props to Yukou Tashiro from Patchstack). Previous releases 5.0.2 — December 22nd, 2026
+Fix: Dragging a price to reorder it saved the wrong order when the product had archived prices. Fix: Typing in the product list search could send many requests at once and slow down the store. Fix: Stripe.js loaded on the checkout page even when Stripe was not enabled. Fix: On sites with a persistent object cache, the product sync could keep restarting after updating to 5.0 and slow down the site. Fix: The checkout Purchase button did nothing when the form shortcode was in a Shortcode block and another plugin added attributes to its paragraph. 5.0.1 — December 17th, 2026
+Fix: Links on the classic customer dashboard, such as orders, plans, invoices, downloads, licenses and payment methods, showed a critical error after updating to 5.0.0. Fix: The checkout Purchase button did nothing when the form shortcode was in a Paragraph block on WordPress 7.0 or later. Fix: Strengthened security of product list links (props to AndrewN from Patchstack). Source SureCart on WordPress.org
 ---
 
 ---
@@ -23149,6 +23282,23 @@ Changelog Fix – Fix the order edit screen crashing or showing “Array” for 
 ---
 
 ---
+title: WooCommerce 11.4.2 Released
+url: https://wordpress-faq.com/news/woocommerce-11-4-2-released/
+date: 2026-12-29
+lastmod: 2026-12-29
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, woocommerce, release, changelog, news
+What&rsquo;s new in WooCommerce 11.4.2 Released: 2026-12-29
+Active installations: 7,000,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog Security – Extend permission checks for certain operations on the customers endpoint #72762 Security – Ignore invalid props when generating variations #72762 Security – Improve billing email checks for orders. #72762 Security – Improve checkout safeguards for overlapping payment attempts. #72762 Security – Improve file path checks for product imports. #72762 Security – Improve formula escaping in Analytics CSV exports. #72762 Security – Improve how Analytics builds REST API requests from page URLs. #72762 Security – Improve how customer names and addresses are handled. #72762 Security – Improve how the Checkout block passes local pickup settings to the page. #72762 Security – Improve order total display safety on customer payment pages. #72762 Security – Improve permission checks for REST API key assignment. #72762 Security – Improve reliability of REST API key nonce handling. #72762 Source WooCommerce on WordPress.org
+---
+
+---
 title: WooCommerce 9.8 Released: HPOS Becomes Default and Checkout Blocks Stable
 url: https://wordpress-faq.com/news/woocommerce-9-8-released/
 date: 2026-05-20
@@ -25106,15 +25256,15 @@ Reddit Sources A checklist I use before launching any new WordPress site (r/Word
 ---
 title: WordPress Plugin & Theme Updates
 url: https://wordpress-faq.com/news/wordpress-plugin-theme-updates/
-date: 2026-12-24
-lastmod: 2026-12-24
+date: 2026-12-30
+lastmod: 2026-12-30
 verdict: <no value>
 confidence: high
 sources: 1
 schema_type: CollectionPage
 tags: wordpress, plugins, themes, updates, news
-Latest versions of popular WordPress plugins and themes Version data pulled directly from the WordPress.org API on 2026-12-24.
-Plugin / theme Version Released Type All-in-One WP Migration and Backup 7.115 2026-12-23 plugin Easy Digital Downloads 3.7.3.1 2026-12-23 plugin Tutor LMS 4.2.5 2026-12-22 plugin SureCart 5.0.2 2026-12-22 plugin Elementor Agent Ready Website Builder 4.4.4 2026-12-21 plugin Ninja Forms 3.16.4 2026-12-21 plugin Blocksy 2.1.66 2026-12-18 theme WooCommerce 11.4.1 2026-12-17 plugin All in One SEO 5.0.7 2026-12-17 plugin Kadence Security 10.0.10 2026-12-17 plugin MC4WP 4.15.1 2026-12-16 plugin Astra 4.14.5 2026-12-16 theme Fluent Forms 7.0.1 2026-12-15 plugin Yoast SEO 29.1 2026-12-14 plugin Rank Math SEO 1.0.285 2026-12-14 plugin Advanced Custom Fields (ACF®) 6.8.13.1 2026-12-14 plugin LiteSpeed Cache 7.9.5 2026-12-10 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin Wordfence Security 9.2.1 2026-12-09 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme Sucuri Security 2.8.2 2026-12-03 plugin W3 Total Cache 2.11.1 2026-11-26 plugin BuddyPress 14.5.7 2026-11-25 plugin Contact Form 7 6.2.6 2026-11-23 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin Hello Elementor 3.5.2 2026-11-03 theme GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
+Latest versions of popular WordPress plugins and themes Version data pulled directly from the WordPress.org API on 2026-12-30.
+Plugin / theme Version Released Type Elementor Agent Ready Website Builder 4.4.6 2026-12-30 plugin SureCart 5.0.3 2026-12-30 plugin Astra 4.14.7 2026-12-30 theme WooCommerce 11.4.2 2026-12-29 plugin Blocksy 2.1.67 2026-12-29 theme LiteSpeed Cache 7.9.6 2026-12-28 plugin Easy Digital Downloads 3.7.4 2026-12-28 plugin Contact Form 7 6.2.7 2026-12-27 plugin BuddyPress 14.5.8 2026-12-24 plugin All-in-One WP Migration and Backup 7.115 2026-12-23 plugin Tutor LMS 4.2.5 2026-12-22 plugin Ninja Forms 3.16.4 2026-12-21 plugin All in One SEO 5.0.7 2026-12-17 plugin Kadence Security 10.0.10 2026-12-17 plugin MC4WP 4.15.1 2026-12-16 plugin Fluent Forms 7.0.1 2026-12-15 plugin Yoast SEO 29.1 2026-12-14 plugin Rank Math SEO 1.0.285 2026-12-14 plugin Advanced Custom Fields (ACF®) 6.8.13.1 2026-12-14 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin Wordfence Security 9.2.1 2026-12-09 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme Sucuri Security 2.8.2 2026-12-03 plugin W3 Total Cache 2.11.1 2026-11-26 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin Hello Elementor 3.5.2 2026-11-03 theme GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
 ---
 
 ---
