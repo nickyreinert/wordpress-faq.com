@@ -20686,6 +20686,25 @@ Fix: Links on the classic customer dashboard, such as orders, plans, invoices, d
 ---
 
 ---
+title: SureCart 5.0.4 Released
+url: https://wordpress-faq.com/news/surecart-5-0-4-released/
+date: 2027-01-01
+lastmod: 2027-01-01
+verdict: <no value>
+confidence: high
+sources: 1
+schema_type: NewsArticle
+tags: wordpress, surecart, release, changelog, news
+What&rsquo;s new in SureCart 5.0.4 Released: January 1st, 2027
+Active installations: 70,000
+Tested up to WordPress 7.2
+Requires PHP 7.4
+Changelog Improvement: If your store hasn’t been claimed yet, WordPress admin now shows the date it will be deleted, with a link to claim it for free. In the last 30 days, the warning also shows outside SureCart’s own pages. Fix: On the classic checkout form, the phone number was saved only when the order was placed, so shipping rates that need a phone number didn’t show. Fix: A page with several customer dashboard sections, such as one per tab, repeated the login form or the opened screen in each section, and the “Add payment method” card form didn’t load. Fix: Picking the same values of a product option filter, such as Color or Size, in a different order gave a different page URL. Fix: On phones, the setup bar in SureCart admin was hidden behind the WordPress toolbar. Fix: Strengthened security of the customer dashboard and checkout blocks (props to AndrewN and Yukou Tashiro from Patchstack). Fix: Strengthened security of the product image slider. Fix: Strengthened security of order bump descriptions at checkout. Fix: Strengthened security of media uploads and bulk actions in the admin. Previous releases 5.0.3 — December 28th, 2026
+Fix: The order bump description did not show on Instant Checkout. Fix: On sites in a language other than English, storefront pages loaded every SureCart translation, including admin ones, which made the pages larger and slower. Fix: The shipping status dropdown on a fulfillment listed statuses that only apply to shipping labels, and “Shipped” was cut off at the bottom of the list. Fix: Strengthened security of guest updates to finished checkouts. Fix: Strengthened security of customer media links and the classic customer dashboard (props to Yukou Tashiro from Patchstack). 5.0.2 — December 22nd, 2026
+Fix: Dragging a price to reorder it saved the wrong order when the product had archived prices. Fix: Typing in the product list search could send many requests at once and slow down the store. Fix: Stripe.js loaded on the checkout page even when Stripe was not enabled. Fix: On sites with a persistent object cache, the product sync could keep restarting after updating to 5.0 and slow down the site. Fix: The checkout Purchase button did nothing when the form shortcode was in a Shortcode block and another plugin added attributes to its paragraph. Source SureCart on WordPress.org
+---
+
+---
 title: SureCart and WooCommerce Compatibility Guide
 url: https://wordpress-faq.com/compatibility/surecart-woocommerce-compatibility/
 date: 2026-06-05
@@ -25264,7 +25283,7 @@ sources: 1
 schema_type: CollectionPage
 tags: wordpress, plugins, themes, updates, news
 Latest versions of popular WordPress plugins and themes Version data pulled directly from the WordPress.org API on 2027-01-01.
-Plugin / theme Version Released Type SureCart 5.0.3 2026-12-31 plugin Elementor Agent Ready Website Builder 4.4.6 2026-12-30 plugin Astra 4.14.7 2026-12-30 theme WooCommerce 11.4.2 2026-12-29 plugin Blocksy 2.1.67 2026-12-29 theme LiteSpeed Cache 7.9.6 2026-12-28 plugin Easy Digital Downloads 3.7.4 2026-12-28 plugin Contact Form 7 6.2.7 2026-12-27 plugin BuddyPress 14.5.8 2026-12-24 plugin All-in-One WP Migration and Backup 7.115 2026-12-23 plugin Tutor LMS 4.2.5 2026-12-22 plugin Ninja Forms 3.16.4 2026-12-21 plugin All in One SEO 5.0.7 2026-12-17 plugin Kadence Security 10.0.10 2026-12-17 plugin MC4WP 4.15.1 2026-12-16 plugin Fluent Forms 7.0.1 2026-12-15 plugin Yoast SEO 29.1 2026-12-14 plugin Rank Math SEO 1.0.285 2026-12-14 plugin Advanced Custom Fields (ACF®) 6.8.13.1 2026-12-14 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin Wordfence Security 9.2.1 2026-12-09 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme Sucuri Security 2.8.2 2026-12-03 plugin W3 Total Cache 2.11.1 2026-11-26 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin Hello Elementor 3.5.2 2026-11-03 theme GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
+Plugin / theme Version Released Type SureCart 5.0.4 2027-01-01 plugin Elementor Agent Ready Website Builder 4.4.6 2026-12-30 plugin Astra 4.14.7 2026-12-30 theme WooCommerce 11.4.2 2026-12-29 plugin Blocksy 2.1.67 2026-12-29 theme LiteSpeed Cache 7.9.6 2026-12-28 plugin Easy Digital Downloads 3.7.4 2026-12-28 plugin Contact Form 7 6.2.7 2026-12-27 plugin BuddyPress 14.5.8 2026-12-24 plugin All-in-One WP Migration and Backup 7.115 2026-12-23 plugin Tutor LMS 4.2.5 2026-12-22 plugin Ninja Forms 3.16.4 2026-12-21 plugin All in One SEO 5.0.7 2026-12-17 plugin Kadence Security 10.0.10 2026-12-17 plugin MC4WP 4.15.1 2026-12-16 plugin Fluent Forms 7.0.1 2026-12-15 plugin Yoast SEO 29.1 2026-12-14 plugin Rank Math SEO 1.0.285 2026-12-14 plugin Advanced Custom Fields (ACF®) 6.8.13.1 2026-12-14 plugin WP Mail SMTP by WPForms 4.11.0 2026-12-10 plugin Wordfence Security 9.2.1 2026-12-09 plugin UpdraftPlus 1.26.17 2026-12-08 plugin Polylang 3.9.3 2026-12-08 plugin Autoptimize 3.1.18 2026-12-06 plugin Kadence 1.6.0.2 2026-12-04 theme Sucuri Security 2.8.2 2026-12-03 plugin W3 Total Cache 2.11.1 2026-11-26 plugin All-In-One Security (AIOS) 5.5.1 2026-11-18 plugin Hello Elementor 3.5.2 2026-11-03 theme GeneratePress 3.6.1 2025-12-01 theme Source WordPress.org Plugin Directory WordPress.org Theme Directory
 ---
 
 ---
